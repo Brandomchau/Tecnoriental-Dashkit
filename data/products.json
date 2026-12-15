@@ -1,0 +1,2363 @@
+[
+  {
+    "id": 1,
+    "name": "Chevrolet Camaro 2016+ 9",
+    "category_id": 1,
+    "year_from": 2016,
+    "year_to": 2026,
+    "images": [
+      "img/productos/Chevrolet Camaro 2016+  9.png",
+      "img/productos-ia/+Chevrolet Camaro 2016+  9.png"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Chevrolet Cruze 2013 9",
+    "category_id": 2,
+    "year_from": 2013,
+    "year_to": null,
+    "images": [
+      "img/productos-ia/+Chevrolet Cruze 2013   9.png",
+      "img/productos/Chevrolet Cruze 2013  9.png"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Chevrolet Buck GMC 2007 - 2012 9",
+    "category_id": 3,
+    "year_from": 2007,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Chevrolet Buck GMC 2007 - 2012   9  revisar.png",
+      "img/productos-ia/+Chevrolet Buck GMC 2007 - 2012   9  revisar.png"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Chevrolet Captiva 2009 -2012 9",
+    "category_id": 4,
+    "year_from": 2009,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Chevrolet Captiva 2009 -2012  9.png",
+      "img/productos-ia/+Chevrolet Captiva 2009 -2012  9.png"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Chevrolet colorado 2001 - 2005 9",
+    "category_id": 5,
+    "year_from": 2001,
+    "year_to": 2005,
+    "images": [
+      "img/productos/Chevrolet colorado 2001 - 2005   9.png",
+      "img/productos-ia/+Chevrolet colorado 2001 - 2005 9.png"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Chevrolet colorado 2015 - 2018 9",
+    "category_id": 5,
+    "year_from": 2015,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Chevrolet colorado 2015 - 2018    9.png",
+      "img/productos-ia/+Chevrolet colorado 2015 - 2018 9.png"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Chevrolet Cruze 2009 - 2011 9",
+    "category_id": 2,
+    "year_from": 2009,
+    "year_to": 2011,
+    "images": [
+      "img/productos/Chevrolet Cruze 2009 - 2011  9.png",
+      "img/productos-ia/+Chevrolet Cruze 2009 - 2011   9.png"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Chevrolet Cruze 2009 - 2014 9",
+    "category_id": 2,
+    "year_from": 2009,
+    "year_to": 2014,
+    "images": [
+      "img/productos/Chevrolet Cruze 2009 - 2014  9.png",
+      "img/productos-ia/+Chevrolet Cruze 2009 - 2014   9.png"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Chevrolet Equinox 2017 - 2022  9 inch",
+    "category_id": 6,
+    "year_from": 2017,
+    "year_to": 2022,
+    "images": [
+      "img/productos/Chevrolet Equinox 2017 - 2022   9.png",
+      "img/productos-ia/+Chevrolet Equinox 2017 - 2022   9.png"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Chevrolet Lova 2006 - 2010 9",
+    "category_id": 7,
+    "year_from": 2006,
+    "year_to": 2010,
+    "images": [
+      "img/productos/Chevrolet Lova 2006 - 2010   9.png",
+      "img/productos-ia/+Chevrolet Lova 2006 - 2010   9.png"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Chevrolet Silverado 2014 - 2018 10",
+    "category_id": 8,
+    "year_from": 2014,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Chevrolet Silverad8 2014 - 2018  10.png",
+      "img/productos-ia/+Chevrolet Silverad8 2014 - 2018  10.png"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Chevrolet Silverado 2014 10",
+    "category_id": 8,
+    "year_from": 2014,
+    "year_to": null,
+    "images": [
+      "img/productos/Chevrolet Silverado 2014  10.png",
+      "img/productos-ia/+Chevrolet Silverado 2014  10.png"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Chevrolet Soil 2010 - 2015 9",
+    "category_id": 9,
+    "year_from": 2010,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Chevrolet Soil 2010 - 2015  9.png",
+      "img/productos-ia/+Chevrolet Soil 2010 - 2015  9.png"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Chevrolet Spark 2015 9",
+    "category_id": 10,
+    "year_from": 2015,
+    "year_to": null,
+    "images": [
+      "img/productos/Chevrolet Spark 2015  9.png",
+      "img/productos-ia/+Chevrolet Spark 2015  9.png"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Chevrolet Spark 2018+",
+    "category_id": 10,
+    "year_from": 2018,
+    "year_to": null,
+    "images": [
+      "img/productos/Chevrolet Spark 2018+  9.png",
+      "img/productos-ia/+Chevrolet Spark 2018+   9.png"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Chevrolet Trax Tracker 2013 - 2016 9",
+    "category_id": 11,
+    "year_from": 2013,
+    "year_to": 2016,
+    "images": [
+      "img/productos/Chevrolet Trax Tracker 2013 - 2016   9.png",
+      "img/productos-ia/+Chevrolet Trax Tracker 2013 - 2016   9.png"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Chrysler 200C",
+    "category_id": 12,
+    "year_from": 2015,
+    "year_to": 2017,
+    "images": [
+      "img/productos/Chrysler 200C 2015 - 2017  9.png",
+      "img/productos-ia/+Chrysler 200C 2015 - 2017   9.png"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Dashkit para tablero universal 9",
+    "category_id": 13,
+    "year_from": null,
+    "year_to": null,
+    "images": [
+      "img/productos/Dashkit para tablero universal   9.png"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Dodge Ram 1500 - 550 2013 - 2019 9",
+    "category_id": 14,
+    "year_from": 2013,
+    "year_to": 2019,
+    "images": [
+      "img/productos/Dodge Ram 1500 - 550 2013 - 2019  9.png",
+      "img/productos-ia/+Dodge Ram 1500 - 550 2013 - 2019  9.png"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Ford C - Max Kuga Ecosport 2011 - 2018 9",
+    "category_id": 15,
+    "year_from": 2011,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Ford C - Max Kuga Ecosport 2011 - 2018   9.png",
+      "img/productos-ia/+Ford C-MAX KUGA ECOSPORT 2011-2018  9.png"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Ford Escape tipo Tesla 2013 - 2019 9",
+    "category_id": 15,
+    "year_from": 2013,
+    "year_to": 2019,
+    "images": [
+      "img/productos/Ford Escape tipo Tesla 2013 - 2019  9.png",
+      "img/productos-ia/+Ford Escape tipo Tesla 2013 - 2019   9.png"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Ford Mustang 2015 - 2019 9",
+    "category_id": 16,
+    "year_from": 2015,
+    "year_to": 2019,
+    "images": [
+      "img/productos/Ford Mustang 2015 - 2019   9.png",
+      "img/productos-ia/+Ford Mustang 2015 - 2019   9.png"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "HILUX REVO 2015-2020 10",
+    "category_id": 17,
+    "year_from": 2015,
+    "year_to": 2020,
+    "images": [
+      "img/productos/HILUX REVO 2015-2020  10.png",
+      "img/productos-ia/+Hilux Revo 2015-2020 10.png"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Honda accord 1998-2003 9",
+    "category_id": 18,
+    "year_from": 1998,
+    "year_to": 2003,
+    "images": [
+      "img/productos/HONDA ACCORD 1998-2003  9.png",
+      "img/productos-ia/+Honda accord 1998-2003 9.png"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Honda Accord 2003-2007 10",
+    "category_id": 18,
+    "year_from": 2003,
+    "year_to": 2007,
+    "images": [
+      "img/productos/Honda Accord 2003-2007   10.png",
+      "img/productos-ia/+Honda Accord 2003-2007 10.png"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Honda civic 11 2022 10",
+    "category_id": 19,
+    "year_from": 2022,
+    "year_to": null,
+    "images": [
+      "img/productos/Honda civic 11 2022  10.png",
+      "img/productos-ia/+Honda civic 11 2022 10.png"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Honda Civic 1996 - 2000 version japonesa 9",
+    "category_id": 19,
+    "year_from": 1996,
+    "year_to": 2000,
+    "images": [
+      "img/productos/Honda Civic 1996 - 2000 version japonesa   9.png",
+      "img/productos-ia/+Honda Civic 1996 - 2000 version japonesa 9.png"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Honda civic 2006-2011 9",
+    "category_id": 19,
+    "year_from": 2006,
+    "year_to": 2011,
+    "images": [
+      "img/productos/Honda civic 2006-2011   9.png",
+      "img/productos-ia/+Honda civic 2006-2011 9.png"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Honda civic 2012-2015 9",
+    "category_id": 19,
+    "year_from": 2012,
+    "year_to": 2015,
+    "images": [
+      "img/productos/HONDA CIVIC 2012-2015  9.png",
+      "img/productos-ia/+Honda civic 2012-2015 9.png"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Honda CIVIC 2013-2017",
+    "category_id": 19,
+    "year_from": 2013,
+    "year_to": 2017,
+    "images": [
+      "img/productos/HONDA CIVIC 2013-2017.png",
+      "img/productos-ia/+Honda CIVIC 2013-2017.png"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Honda CRV 1995 - 2001",
+    "category_id": 20,
+    "year_from": 1995,
+    "year_to": 2001,
+    "images": [
+      "img/productos/Honda CRV 1995 - 2001.png",
+      "img/productos-ia/+Honda CRV 1995 - 2001.png"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "HONDA CRV 2007-2011 9",
+    "category_id": 20,
+    "year_from": null,
+    "year_to": null,
+    "images": [
+      "img/productos/HONDA CRV 2007-2011  9.png",
+      "img/productos-ia/+HONDA CRV 2007-2011  9.png"
+    ]
+  },
+  {
+    "id": 33,
+    "name": "Honda CRV 2012-2016 9",
+    "category_id": 20,
+    "year_from": null,
+    "year_to": null,
+    "images": [
+      "img/productos/HONDA CRV 2012-2016  9.png",
+      "img/productos-ia/+Honda CRV 2012-2016  9.png"
+    ]
+  },
+  {
+    "id": 34,
+    "name": "Honda CRV 2012-2016 10",
+    "category_id": 20,
+    "year_from": 2012,
+    "year_to": 2016,
+    "images": [
+      "img/productos/HONDA CRV 2012-2016  10.png",
+      "img/productos-ia/+Honda CRV 2012-2016 10.png"
+    ]
+  },
+  {
+    "id": 35,
+    "name": "Honda CRV 2017 9",
+    "category_id": 20,
+    "year_from": 2017,
+    "year_to": null,
+    "images": [
+      "img/productos/HONDA CRV 2017  9.png",
+      "img/productos-ia/+Honda CRV 2017 9.png"
+    ]
+  },
+  {
+    "id": 36,
+    "name": "Honda CRV 2023 10",
+    "category_id": 20,
+    "year_from": 2023,
+    "year_to": null,
+    "images": [
+      "img/productos/Honda CRV 2023  10  img 2.png",
+      "img/productos/Honda CRV 2023  10   img 1.png",
+      "img/productos-ia/+Honda CRV 2023 10.png"
+    ]
+  },
+  {
+    "id": 37,
+    "name": "Honda Fit 2002 - 2008 9",
+    "category_id": 21,
+    "year_from": 2002,
+    "year_to": 2008,
+    "images": [
+      "img/productos/Honda Fit 2002 - 2008   9.png",
+      "img/productos-ia/+Honda Fit 2002 - 2008 9.png"
+    ]
+  },
+  {
+    "id": 38,
+    "name": "Honda fit 2009-2013 10",
+    "category_id": 21,
+    "year_from": 2009,
+    "year_to": 2013,
+    "images": [
+      "img/productos/Honda fit 2009-2013  10.png",
+      "img/productos-ia/+Honda fit 2009-2013 10.png"
+    ]
+  },
+  {
+    "id": 39,
+    "name": "Honda Fit 2013-2015 10",
+    "category_id": 21,
+    "year_from": 2013,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Honda Fit 2013-2015   10.png",
+      "img/productos-ia/+Honda Fit 2013-2015 10.png"
+    ]
+  },
+  {
+    "id": 40,
+    "name": "Honda fit 2014 - 2019 9",
+    "category_id": 21,
+    "year_from": 2014,
+    "year_to": 2019,
+    "images": [
+      "img/productos/Honda fit 2014 - 2019   9.png",
+      "img/productos-ia/+Honda fit 2014 - 2019 9.png"
+    ]
+  },
+  {
+    "id": 41,
+    "name": "Honda odyssey 2000-2003 9",
+    "category_id": 22,
+    "year_from": 2000,
+    "year_to": 2003,
+    "images": [
+      "img/productos/HONDA ODYSSEY 2000-2003  9.png",
+      "img/productos-ia/+Honda odyssey 2000-2003 9.png"
+    ]
+  },
+  {
+    "id": 42,
+    "name": "Honda odyssey 2005 - 2010 10",
+    "category_id": 22,
+    "year_from": 2005,
+    "year_to": 2010,
+    "images": [
+      "img/productos/Honda odyssey 2005 - 2010   10.png",
+      "img/productos-ia/+Honda odyssey 2005 - 2010 10.png"
+    ]
+  },
+  {
+    "id": 43,
+    "name": "Honda Odyssey 2009-2014 10",
+    "category_id": 22,
+    "year_from": 2009,
+    "year_to": 2014,
+    "images": [
+      "img/productos/HONDA ODYSSEY 2009-2014  10.png",
+      "img/productos-ia/+Honda Odyssey 2009-2014 10.jpg"
+    ]
+  },
+  {
+    "id": 44,
+    "name": "Honda Pilot 2005 - 2008 9",
+    "category_id": 23,
+    "year_from": 2005,
+    "year_to": 2008,
+    "images": [
+      "img/productos/Honda Pilot 2005 - 2008  9.png",
+      "img/productos-ia/+Honda Pilot 2005 - 2008 9.png"
+    ]
+  },
+  {
+    "id": 45,
+    "name": "Hyundai Elantra 2012 9",
+    "category_id": 24,
+    "year_from": 2012,
+    "year_to": null,
+    "images": [
+      "img/productos/Hyundai Elantra 2012   9.png",
+      "img/productos-ia/+Hyundai Elantra 2012 9.png"
+    ]
+  },
+  {
+    "id": 46,
+    "name": "Hyundai Elantra 2014 9.",
+    "category_id": 24,
+    "year_from": 2014,
+    "year_to": null,
+    "images": [
+      "img/productos/HYUNDAI ELANTRA 2014  9.png",
+      "img/productos-ia/+Hyundai elantra 2014 9.png"
+    ]
+  },
+  {
+    "id": 47,
+    "name": "Hyundai Santa Fe 2013 - 2018 9",
+    "category_id": 25,
+    "year_from": 2013,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Hyundai Santa Fe 2013 - 2018   9.png",
+      "img/productos-ia/+Hyundai Santa Fe 2013 - 2018 9.png"
+    ]
+  },
+  {
+    "id": 48,
+    "name": "Isuzu D - MAX Chevrolet colorado 2001 - 2005 9",
+    "category_id": 26,
+    "year_from": 2001,
+    "year_to": 2005,
+    "images": [
+      "img/productos/Isuzu D - MAX -- Chevrolet colorado 2001 - 2005    9.png",
+      "img/productos-ia/+Isuzu D - MAX Chevrolet colorado 2001 - 2005 9.png"
+    ]
+  },
+  {
+    "id": 49,
+    "name": "Isuzu D- MAX Chevrolet Colorado 2006 - 2012 9",
+    "category_id": 26,
+    "year_from": 2006,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Isuzu D- MAX --- Chevrolet Colorado 2006 - 2012   9.png",
+      "img/productos-ia/+Isuzu D- MAX Chevrolet Colorado 2006 - 2012 9.png"
+    ]
+  },
+  {
+    "id": 50,
+    "name": "Isuzu D-MAX - CHEVROLET COLORADO 2017",
+    "category_id": 26,
+    "year_from": 2017,
+    "year_to": null,
+    "images": [
+      "img/productos/ISUZU D-MAX CHEVROLET COLORADO 2017.png",
+      "img/productos-ia/+Isuzu D-MAX - CHEVROLET COLORADO 2017.png"
+    ]
+  },
+  {
+    "id": 51,
+    "name": "Isuzu D-MAX 2015-2018 9",
+    "category_id": 27,
+    "year_from": 2015,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Isuzu D-MAX 2015 - 2018  9.png",
+      "img/productos-ia/+Isuzu D-MAX 2015-2018 9.png"
+    ]
+  },
+  {
+    "id": 52,
+    "name": "Jeep Cherokee Compass 2017+ 10",
+    "category_id": 28,
+    "year_from": 2017,
+    "year_to": null,
+    "images": [
+      "img/productos/Jeep Cherokee Compass 2017+  10.png",
+      "img/productos-ia/+Jeep Cherokee Compass 2017+  10.png"
+    ]
+  },
+  {
+    "id": 53,
+    "name": "Jeep Compass 2007 - 2009 10",
+    "category_id": 29,
+    "year_from": 2007,
+    "year_to": 2009,
+    "images": [
+      "img/productos/Jeep Compass 2007 - 2009  10.png",
+      "img/productos-ia/+Jeep Compass 2007 - 2009  10.png"
+    ]
+  },
+  {
+    "id": 54,
+    "name": "Jeep Compass 2010 - 2016 10",
+    "category_id": 29,
+    "year_from": 2010,
+    "year_to": 2016,
+    "images": [
+      "img/productos/Jeep Compass 2010 - 2016   10.png",
+      "img/productos-ia/+Jeep Compass 2010 - 2016   10.png"
+    ]
+  },
+  {
+    "id": 55,
+    "name": "Jeep Grand Cherokee 2004 - 2005 9",
+    "category_id": 30,
+    "year_from": 2004,
+    "year_to": 2005,
+    "images": [
+      "img/productos/Jeep Grand Cherokee 2004 - 2005  9.png",
+      "img/productos-ia/+Jeep Grand Cherokee 2004 - 2005  9.png"
+    ]
+  },
+  {
+    "id": 56,
+    "name": "Jeep Grand Cherokee 2014 - 2018 10",
+    "category_id": 30,
+    "year_from": 2014,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Jeep Grand Cherokee 2014 - 2018   10.png",
+      "img/productos-ia/+Jeep Grand Cherokee 2014 - 2018   10.png"
+    ]
+  },
+  {
+    "id": 57,
+    "name": "Jeep Liberty 2002 - 2007 9",
+    "category_id": 31,
+    "year_from": 2002,
+    "year_to": 2007,
+    "images": [
+      "img/productos/Jeep Liberty 2002 - 2007  9.png",
+      "img/productos-ia/+Jeep Liberty 2002 - 2007  9.png"
+    ]
+  },
+  {
+    "id": 58,
+    "name": "Jeep Liberty 2008 - 2012 10",
+    "category_id": 31,
+    "year_from": 2008,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Jeep Liberty 2008 - 2012  10.png",
+      "img/productos-ia/+Jeep Liberty 2008 - 2012  10.png"
+    ]
+  },
+  {
+    "id": 59,
+    "name": "Kia Optima K5 2013 - 2015 9",
+    "category_id": 32,
+    "year_from": 2013,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Kia Optima K5 2013 - 2015   9.png",
+      "img/productos-ia/+Kia Optima K5 2013 - 2015 9.png"
+    ]
+  },
+  {
+    "id": 60,
+    "name": "Kia picanto 2017 - 2018 9",
+    "category_id": 33,
+    "year_from": 2017,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Kia picanto 2017 - 2018   9.png",
+      "img/productos-ia/+Kia picanto 2017 - 2018 9.png"
+    ]
+  },
+  {
+    "id": 61,
+    "name": "Kia sorento 2015 10",
+    "category_id": 34,
+    "year_from": 2015,
+    "year_to": null,
+    "images": [
+      "img/productos/KIA SORENTO 2015  10.png",
+      "img/productos-ia/+Kia sorento 2015 10.png"
+    ]
+  },
+  {
+    "id": 62,
+    "name": "Lexus 4700 1998-2002 9",
+    "category_id": 35,
+    "year_from": 1998,
+    "year_to": 2002,
+    "images": [
+      "img/productos/LEXUS 4700  1998-2002  9.png",
+      "img/productos-ia/+Lexus 4700 1998-2002  9.png"
+    ]
+  },
+  {
+    "id": 63,
+    "name": "Mazda 2 2007 - 2014 9",
+    "category_id": 36,
+    "year_from": 2007,
+    "year_to": 2014,
+    "images": [
+      "img/productos/Mazda 2 2007 - 2014   9.png",
+      "img/productos-ia/+Mazda 2 2007 - 2014   9.png"
+    ]
+  },
+  {
+    "id": 64,
+    "name": "Mazda 3 Axela 2004 - 2009 9",
+    "category_id": 37,
+    "year_from": 2004,
+    "year_to": 2009,
+    "images": [
+      "img/productos/Mazda 3 Axela 2004 - 2009   9.png",
+      "img/productos-ia/+Mazda 3 Axela 2004 - 2009   9.png"
+    ]
+  },
+  {
+    "id": 65,
+    "name": "Mazda 6 2009 - 2013 9",
+    "category_id": 38,
+    "year_from": 2009,
+    "year_to": 2013,
+    "images": [
+      "img/productos/Mazda 6  2009 - 2013   9.png",
+      "img/productos-ia/+Mazda 6  2009 - 2013   9.png"
+    ]
+  },
+  {
+    "id": 66,
+    "name": "Mazda 6 2009 - 2015 9",
+    "category_id": 38,
+    "year_from": 2009,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Mazda 6 2009 - 2015  9.png",
+      "img/productos-ia/+Mazda 6 2009 - 2015  9.png"
+    ]
+  },
+  {
+    "id": 67,
+    "name": "Mazda 323 Haima 2002 - 2008 9",
+    "category_id": 39,
+    "year_from": 2002,
+    "year_to": 2008,
+    "images": [
+      "img/productos/Mazda 323 Haima 2002 - 2008  9.png",
+      "img/productos-ia/+Mazda 323 Haima 2002 - 2008  9.png"
+    ]
+  },
+  {
+    "id": 68,
+    "name": "Mazda BT 50 2006 - 2011 9",
+    "category_id": 40,
+    "year_from": 2006,
+    "year_to": 2011,
+    "images": [
+      "img/productos/Mazda BT 50 2006 - 2011  9.png",
+      "img/productos-ia/+Mazda BT 50 2006 - 2011  9.png"
+    ]
+  },
+  {
+    "id": 69,
+    "name": "Mazda BT 50 2012 - 2018 9",
+    "category_id": 40,
+    "year_from": 2012,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Mazda BT 50 2012 - 2018  9.png",
+      "img/productos-ia/+Mazda BT 50 2012 - 2018  9.png"
+    ]
+  },
+  {
+    "id": 70,
+    "name": "Mazda CX - 5 2017 - 2018 9",
+    "category_id": 41,
+    "year_from": 2017,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Mazda CX - 5 2017 - 2018  9.png",
+      "img/productos-ia/+Mazda CX - 5 2017 - 2018   9.png"
+    ]
+  },
+  {
+    "id": 71,
+    "name": "Nissan altima 2008- 2012 9",
+    "category_id": 42,
+    "year_from": 2008,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Nissan altima 2008- 2012   9.png",
+      "img/productos-ia/+Nissan altima 2008- 2012 9.png"
+    ]
+  },
+  {
+    "id": 72,
+    "name": "Nissan altima 2013 - 2018 9",
+    "category_id": 42,
+    "year_from": 2013,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Nissan altima 2013 - 2018  9.png",
+      "img/productos-ia/+Nissan altima 2013 - 2018  9.png"
+    ]
+  },
+  {
+    "id": 73,
+    "name": "Nissan altima 2013 - 2018 10",
+    "category_id": 42,
+    "year_from": 2013,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Nissan altima 2013 - 2018   10.png",
+      "img/productos-ia/+Nissan altima 2013 - 2018 10.png"
+    ]
+  },
+  {
+    "id": 74,
+    "name": "Nissan altima 2013 9",
+    "category_id": 42,
+    "year_from": 2013,
+    "year_to": null,
+    "images": [
+      "img/productos/Nissan altima 2013   9.png",
+      "img/productos-ia/+Nissan altima 2013 9.png"
+    ]
+  },
+  {
+    "id": 75,
+    "name": "Nissan navara 2006 - 2012 9",
+    "category_id": 43,
+    "year_from": 2006,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Nissan navara 2006 - 2012   9.png",
+      "img/productos-ia/+Nissan navara 2006 - 2012 9.png"
+    ]
+  },
+  {
+    "id": 76,
+    "name": "Nissan navara 2018 pantalla vertical",
+    "category_id": 43,
+    "year_from": 2018,
+    "year_to": null,
+    "images": [
+      "img/productos/Nissan navara 2018  pantalla vertical.png",
+      "img/productos-ia/+Nissan navara 2018 pantalla vertical.png"
+    ]
+  },
+  {
+    "id": 77,
+    "name": "Nissan Navara D40 2006-2012 9",
+    "category_id": 43,
+    "year_from": 2006,
+    "year_to": 2012,
+    "images": [
+      "img/productos/NISSAN NAVARA D40  2006- 2012  9.png",
+      "img/productos-ia/+Nissan Navara D40 2006-2012  9.png"
+    ]
+  },
+  {
+    "id": 78,
+    "name": "Nissan NP300 2017 - 2019 9",
+    "category_id": 44,
+    "year_from": 2017,
+    "year_to": 2019,
+    "images": [
+      "img/productos/Nissan NP300 2017 - 2019  9.png",
+      "img/productos-ia/+Nissan NP300 2017 - 2019  9.png"
+    ]
+  },
+  {
+    "id": 79,
+    "name": "NISSAN NV200 2010-2018 9",
+    "category_id": 45,
+    "year_from": 2010,
+    "year_to": 2018,
+    "images": [
+      "img/productos/NISSAN NV200  2010-2018  9.png",
+      "img/productos-ia/+NISSAN NV200 2010-2018  9.png"
+    ]
+  },
+  {
+    "id": 80,
+    "name": "Nissan Patrol 1997 - 2005 9",
+    "category_id": 46,
+    "year_from": 1997,
+    "year_to": 2005,
+    "images": [
+      "img/productos/Nissan Patrol 1997 - 2005   9.png",
+      "img/productos-ia/+Nissan Patrol 1997 - 2005 9.png"
+    ]
+  },
+  {
+    "id": 81,
+    "name": "Nissan Qashqai 2020 10",
+    "category_id": 47,
+    "year_from": 2020,
+    "year_to": null,
+    "images": [
+      "img/productos/Nissan Qashqai 2020   10.png",
+      "img/productos-ia/+Nissan Qashqai 2020 10.png"
+    ]
+  },
+  {
+    "id": 82,
+    "name": "Nissan sentra 2012 - 2016 10",
+    "category_id": 48,
+    "year_from": 2012,
+    "year_to": 2016,
+    "images": [
+      "img/productos/Nissan sentra 2012 - 2016   10.png",
+      "img/productos-ia/+Nissan sentra 2012 - 2016 10.png"
+    ]
+  },
+  {
+    "id": 83,
+    "name": "Nissan sentra 2016 - 2019 10",
+    "category_id": 48,
+    "year_from": 2016,
+    "year_to": 2019,
+    "images": [
+      "img/productos/Nissan sentra 2016 - 2019   10 .png",
+      "img/productos-ia/+Nissan sentra 2016 - 2019 10.png"
+    ]
+  },
+  {
+    "id": 84,
+    "name": "Nissan X-TRAIL 2003 - 2007 10",
+    "category_id": 49,
+    "year_from": 2003,
+    "year_to": 2007,
+    "images": [
+      "img/productos/Nissan X-TRAIL 2003 - 2007  10.png",
+      "img/productos-ia/+Nissan X-TRAIL 2003 - 2007 10.png"
+    ]
+  },
+  {
+    "id": 85,
+    "name": "Nissan X-TRAIL, QASHQAI 2008-2013 10",
+    "category_id": 49,
+    "year_from": 2008,
+    "year_to": 2013,
+    "images": [
+      "img/productos/NISSAN X-TRAIL, QASHQAI 2008-2013  10.png",
+      "img/productos-ia/+Nissan X-TRAIL,  QASHQAI 2008-2013  10.png"
+    ]
+  },
+  {
+    "id": 86,
+    "name": "Rejias de aire acondicionado corolla 2008-2013",
+    "category_id": 50,
+    "year_from": 2008,
+    "year_to": 2013,
+    "images": [
+      "img/productos/Rejias de aire acondicionado corolla 2008-2013.png",
+      "img/productos-ia/+Rejias de aire acondicionado corolla 2008-2013.png"
+    ]
+  },
+  {
+    "id": 87,
+    "name": "Rejillas aire condicionado toyota corolla 2007-2013",
+    "category_id": 50,
+    "year_from": 2007,
+    "year_to": 2013,
+    "images": [
+      "img/productos/Rejillas aire acondicionado toyota corolla 2007-2013.png",
+      "img/productos-ia/+Rejillas aire  condicionado toyota corolla 2007-2013.png"
+    ]
+  },
+  {
+    "id": 88,
+    "name": "TOYOTA TACOMA 2017 9",
+    "category_id": 51,
+    "year_from": 2017,
+    "year_to": null,
+    "images": [
+      "img/productos/TOYOTA TACOMA 2017  9.png",
+      "img/productos-ia/+Tacoma 17 9.png"
+    ]
+  },
+  {
+    "id": 89,
+    "name": "Toyota 4 Runner 2014 - 2019 9",
+    "category_id": 52,
+    "year_from": 2014,
+    "year_to": 2019,
+    "images": [
+      "img/productos/Toyota 4 Runner 2014 - 2019   9.png",
+      "img/productos-ia/+Toyota 4 Runner 2014 - 2019 9.png"
+    ]
+  },
+  {
+    "id": 90,
+    "name": "Toyota 4 Runner 2014-2019 9",
+    "category_id": 52,
+    "year_from": 2014,
+    "year_to": 2019,
+    "images": [
+      "img/productos-ia/+Toyota 4 Runner 2014-2019 9.png",
+      "img/productos/TOYOTA 4 RUNNER 2014-2019  9.png"
+    ]
+  },
+  {
+    "id": 91,
+    "name": "Toyota camry 2002-2005 9",
+    "category_id": 53,
+    "year_from": 2002,
+    "year_to": 2005,
+    "images": [
+      "img/productos/Toyota camry 2002-2005   9.png",
+      "img/productos-ia/+Toyota camry 2002-2005 9.png"
+    ]
+  },
+  {
+    "id": 92,
+    "name": "Toyota corolla 1995 - 2001 9",
+    "category_id": 50,
+    "year_from": 1995,
+    "year_to": 2001,
+    "images": [
+      "img/productos/Toyota corolla 1995 - 2001   9  img2.png",
+      "img/productos-ia/+Toyota corolla 1995 - 2001 9.png"
+    ]
+  },
+  {
+    "id": 93,
+    "name": "TOYOTA COROLLA 2003-2006 9",
+    "category_id": 50,
+    "year_from": 2003,
+    "year_to": 2006,
+    "images": [
+      "img/productos/TOYOTA COROLLA 2003-2006  9.png",
+      "img/productos-ia/+Toyota corolla 2003-2006 9.png"
+    ]
+  },
+  {
+    "id": 94,
+    "name": "TOYOTA COROLLA 2005 9",
+    "category_id": 50,
+    "year_from": 2005,
+    "year_to": null,
+    "images": [
+      "img/productos/TOYOTA COROLLA 2005  9.png",
+      "img/productos-ia/+Toyota corolla 2005 9.png"
+    ]
+  },
+  {
+    "id": 95,
+    "name": "TOYOTA COROLLA 2007-2011 9",
+    "category_id": 50,
+    "year_from": 2007,
+    "year_to": 2011,
+    "images": [
+      "img/productos/TOYOTA COROLLA 2007-2011  9.png",
+      "img/productos-ia/+Toyota corolla 2007-2011 9.png"
+    ]
+  },
+  {
+    "id": 96,
+    "name": "TOYOTA COROLLA 2014-2016 10",
+    "category_id": 50,
+    "year_from": 2014,
+    "year_to": 2016,
+    "images": [
+      "img/productos/TOYOTA COROLLA 2014-2016  10 .png",
+      "img/productos-ia/+Toyota corolla 2014-2016 10.png"
+    ]
+  },
+  {
+    "id": 97,
+    "name": "TOYOTA COROLLA 2017 10",
+    "category_id": 50,
+    "year_from": 2017,
+    "year_to": null,
+    "images": [
+      "img/productos/TOYOTA COROLLA 2017  10.png",
+      "img/productos-ia/+Toyota corolla 2017 10.png"
+    ]
+  },
+  {
+    "id": 98,
+    "name": "TOYOTA COROLLA ALTIS 2019 10",
+    "category_id": 50,
+    "year_from": 2019,
+    "year_to": null,
+    "images": [
+      "img/productos/TOYOTA COROLLA ALTIS 2019  10.png",
+      "img/productos-ia/+Toyota corolla altis 2019 10.png"
+    ]
+  },
+  {
+    "id": 99,
+    "name": "TOYOTA COROLLA 1993-1999 9",
+    "category_id": 50,
+    "year_from": 1993,
+    "year_to": 1999,
+    "images": [
+      "img/productos/TOYOTA CORROLLA 1993-1999  9.png",
+      "img/productos-ia/+Toyota corrolla 1993-1999 9.png"
+    ]
+  },
+  {
+    "id": 100,
+    "name": "TOYOTA FORTUNER 2007-2015 9",
+    "category_id": 54,
+    "year_from": 2007,
+    "year_to": 2015,
+    "images": [
+      "img/productos/TOYOTA FORTUNER 2007-2015  9.png",
+      "img/productos-ia/+Toyota FORTUNER 2007-2015  9.png"
+    ]
+  },
+  {
+    "id": 101,
+    "name": "Toyota Hiace 2005 - 2018 10",
+    "category_id": 55,
+    "year_from": 2005,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Toyota Hiace 2005 - 2018   10.png",
+      "img/productos-ia/+Toyota HIACE 2005-2018  10.png"
+    ]
+  },
+  {
+    "id": 102,
+    "name": "TOYOTA HAICE 2010-2018 10",
+    "category_id": 55,
+    "year_from": 2010,
+    "year_to": 2018,
+    "images": [
+      "img/productos/TOYOTA HAICE 2010-2018  10.png",
+      "img/productos-ia/+Toyota hiace 2010-2018  10.png"
+    ]
+  },
+  {
+    "id": 103,
+    "name": "TOYOTA HIGHLANDER 2002-2006",
+    "category_id": 56,
+    "year_from": null,
+    "year_to": null,
+    "images": [
+      "img/productos/TOYOTA HIGHLANDER 2002-2006.png",
+      "img/productos-ia/+TOYOTA HIGHLANDER 2002-2006 9.png"
+    ]
+  },
+  {
+    "id": 104,
+    "name": "TOYOTA HIGHLANDER 2015 10",
+    "category_id": 56,
+    "year_from": 2015,
+    "year_to": null,
+    "images": [
+      "img/productos/TOYOTA HIGHLANDER 2015  10.png",
+      "img/productos-ia/+Toyota highlander 2015  10.png"
+    ]
+  },
+  {
+    "id": 105,
+    "name": "TOYOTA LAND CRUISER LC200 2007-2015",
+    "category_id": 57,
+    "year_from": 2007,
+    "year_to": 2015,
+    "images": [
+      "img/productos/TOYOTA LAND CRUISER LC200 2007-2015.png",
+      "img/productos-ia/+Toyota LAND CRUISER LC200 2007-2015 9.png"
+    ]
+  },
+  {
+    "id": 106,
+    "name": "Toyota Land Cruiser Prado 2002 - 2009 9",
+    "category_id": 58,
+    "year_from": 2002,
+    "year_to": 2009,
+    "images": [
+      "img/productos/Toyota Land Cruiser Prado 2002 - 2009   9.png",
+      "img/productos-ia/+Toyota LAND CRUISER LC200 2007-2015.png"
+    ]
+  },
+  {
+    "id": 107,
+    "name": "Toyota Matrix 2003 - 2004 9",
+    "category_id": 59,
+    "year_from": 2003,
+    "year_to": 2004,
+    "images": [
+      "img/productos/Toyota Matrix 2003 - 2004   9.png",
+      "img/productos-ia/+Toyota Matrix 2003 - 2004 9.png"
+    ]
+  },
+  {
+    "id": 108,
+    "name": "TOYOTA RAIZER 2020 10",
+    "category_id": 60,
+    "year_from": 2020,
+    "year_to": null,
+    "images": [
+      "img/productos/TOYOTA RAIZER 2020  10 .png",
+      "img/productos-ia/+Toyota Raize 2020 10.png"
+    ]
+  },
+  {
+    "id": 109,
+    "name": "TOYOTA RAV4 2001-2005 9",
+    "category_id": 61,
+    "year_from": 2001,
+    "year_to": 2005,
+    "images": [
+      "img/productos/TOYOTA RAV4 2001-2005  9.png",
+      "img/productos-ia/+Toyota RAV4 2001-2005  9.png"
+    ]
+  },
+  {
+    "id": 110,
+    "name": "TOYOTA RAV4 2006-2012 9",
+    "category_id": 61,
+    "year_from": 2006,
+    "year_to": 2012,
+    "images": [
+      "img/productos/TOYOTA RAV4 2006-2012  9.png",
+      "img/productos-ia/+Toyota RAV4 2006-2012 9.png"
+    ]
+  },
+  {
+    "id": 111,
+    "name": "Toyota RAV4 2013 - 2018 10",
+    "category_id": 61,
+    "year_from": 2013,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Toyota RAV4 2013 - 2018   10.png",
+      "img/productos-ia/+Toyota RAV4 2013 - 2018 10.png"
+    ]
+  },
+  {
+    "id": 112,
+    "name": "TOYOTA SIENNA 2004-2010 9",
+    "category_id": 62,
+    "year_from": 2004,
+    "year_to": 2010,
+    "images": [
+      "img/productos/TOYOTA SIENNA 2004-2010  9.png",
+      "img/productos-ia/+Toyota SIENNA 2004-2010  9.png"
+    ]
+  },
+  {
+    "id": 113,
+    "name": "Toyota Tacoma 2005 - 2013 9",
+    "category_id": 51,
+    "year_from": 2005,
+    "year_to": 2013,
+    "images": [
+      "img/productos/Toyota Tacoma 2005 - 2013  9.png",
+      "img/productos-ia/+Toyota Tacoma 2005 - 2013   9.png"
+    ]
+  },
+  {
+    "id": 114,
+    "name": "TOYOTA TACOMA 2005-2013",
+    "category_id": 51,
+    "year_from": 2005,
+    "year_to": 2013,
+    "images": [
+      "img/productos/TOYOTA TACOMA 2005-2013.png",
+      "img/productos-ia/+Toyota Tacoma 2005 - 2013  9.png"
+    ]
+  },
+  {
+    "id": 115,
+    "name": "TOYOTA TACOMA 2016-2020 10",
+    "category_id": 51,
+    "year_from": 2016,
+    "year_to": 2020,
+    "images": [
+      "img/productos/TOYOTA TACOMA 2016-2020  10.png",
+      "img/productos-ia/+Toyota Tacoma 2005 - 2013.png"
+    ]
+  },
+  {
+    "id": 116,
+    "name": "Toyota corolla 2014-2016 10",
+    "category_id": 50,
+    "year_from": 2014,
+    "year_to": 2016,
+    "images": [
+      "img/productos/Toyota corolla 2014-2016  10.png",
+      "img/productos-ia/+Toyota tacoma 2016-2020 10.png"
+    ]
+  },
+  {
+    "id": 117,
+    "name": "TOYOTA VIOS 2008-2013 9",
+    "category_id": 63,
+    "year_from": 2008,
+    "year_to": 2013,
+    "images": [
+      "img/productos/TOYOTA VIOS 2008-2013  9.png",
+      "img/productos-ia/+Toyota VIOS 2008-2013  9.png"
+    ]
+  },
+  {
+    "id": 118,
+    "name": "TOYOTA YARIS 1999-2005 9",
+    "category_id": 64,
+    "year_from": 1999,
+    "year_to": 2005,
+    "images": [
+      "img/productos/TOYOTA YARIS 1999-2005  9.png",
+      "img/productos-ia/+Toyota yaris 1999-2005  9.png"
+    ]
+  },
+  {
+    "id": 119,
+    "name": "TOYOTA YARIS 2005-2011 9",
+    "category_id": 64,
+    "year_from": 2005,
+    "year_to": 2011,
+    "images": [
+      "img/productos/TOYOTA YARIS 2005-2011  9.png",
+      "img/productos-ia/+Toyota yaris 2005-2011 9.png"
+    ]
+  },
+  {
+    "id": 120,
+    "name": "Toyota yaris 2012 9",
+    "category_id": 64,
+    "year_from": 2012,
+    "year_to": null,
+    "images": [
+      "img/productos/Toyota yaris 2012  9.png",
+      "img/productos-ia/+Toyota yaris 2012 9.png"
+    ]
+  },
+  {
+    "id": 121,
+    "name": "Hyundai accent 2006 - 2011 9",
+    "category_id": 65,
+    "year_from": 2006,
+    "year_to": 2011,
+    "images": [
+      "img/productos/Hyundai accent 2006 - 2011  9.png",
+      "img/productos-ia/+Hyundai accent 2006 - 2011 9.png"
+    ]
+  },
+  {
+    "id": 122,
+    "name": "Hyundai Creta IX25 2014 9",
+    "category_id": 66,
+    "year_from": 2014,
+    "year_to": null,
+    "images": [
+      "img/productos/Hyundai Creta IX25 2014    9.png",
+      "img/productos-ia/+Hyundai Creta IX25 2014 9.png"
+    ]
+  },
+  {
+    "id": 123,
+    "name": "Hyundai H1 Starex 2016 9",
+    "category_id": 67,
+    "year_from": 2016,
+    "year_to": null,
+    "images": [
+      "img/productos/Hyundai H1 Starex 2016  9.png",
+      "img/productos-ia/+Hyundai H1 Starex 2016 9.png"
+    ]
+  },
+  {
+    "id": 124,
+    "name": "Hyundai i10 2006 - 2010 9",
+    "category_id": 68,
+    "year_from": 2006,
+    "year_to": 2010,
+    "images": [
+      "img/productos/Hyundai i10 2006 - 2010  9.png",
+      "img/productos-ia/+Hyundai i10 2006 - 2010 9.png"
+    ]
+  },
+  {
+    "id": 125,
+    "name": "Hyundai Solaris accent Verna 2010 - 2016 9",
+    "category_id": 69,
+    "year_from": 2010,
+    "year_to": 2016,
+    "images": [
+      "img/productos/Hyundai Solaris accent Verna 2010 - 2016   9.png",
+      "img/productos-ia/+Hyundai Solaris accent Verna 2010 - 2016 9.png"
+    ]
+  },
+  {
+    "id": 126,
+    "name": "Hyundai Staria H1 2021 10",
+    "category_id": 70,
+    "year_from": 2021,
+    "year_to": null,
+    "images": [
+      "img/productos/Hyundai Staria H1 2021   10.png",
+      "img/productos-ia/+Hyundai Staria H1 2021 10.png"
+    ]
+  },
+  {
+    "id": 127,
+    "name": "Hyundai Tucson 2006 - 2013 10",
+    "category_id": 71,
+    "year_from": 2006,
+    "year_to": 2013,
+    "images": [
+      "img/productos/Hyundai Tucson 2006 - 2013  10.png",
+      "img/productos-ia/+Hyundai Tucson 2006 - 2013 10.png"
+    ]
+  },
+  {
+    "id": 128,
+    "name": "Hyundai tucson 2010 - 2015 10",
+    "category_id": 71,
+    "year_from": 2010,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Hyundai tucson 2010 - 2015  10.png",
+      "img/productos-ia/+Hyundai tucson 2010 - 2015 10.png"
+    ]
+  },
+  {
+    "id": 129,
+    "name": "Isuzu D - MAX - X - Terrain 2022 9",
+    "category_id": 27,
+    "year_from": 2022,
+    "year_to": null,
+    "images": [
+      "img/productos/Isuzu D - MAX - X - Terrain 2022   9.png",
+      "img/productos-ia/+Isuzu D - MAX - X - Terrain 2022 9.png"
+    ]
+  },
+  {
+    "id": 130,
+    "name": "Kia Picanto 2011 - 2015 9",
+    "category_id": 33,
+    "year_from": 2011,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Kia Picanto 2011 - 2015   9.png",
+      "img/productos-ia/+Kia Picanto 2011 - 2015 9.png"
+    ]
+  },
+  {
+    "id": 131,
+    "name": "Kia Rio K3 2013 - 2015 9",
+    "category_id": 72,
+    "year_from": 2013,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Kia Rio K3 2013 - 2015   9.png",
+      "img/productos-ia/+Kia Rio K3 2013 - 2015 9.png"
+    ]
+  },
+  {
+    "id": 132,
+    "name": "Kia Rio K3 2015 9",
+    "category_id": 72,
+    "year_from": 2015,
+    "year_to": null,
+    "images": [
+      "img/productos/Kia Rio K3 2015   9.png",
+      "img/productos-ia/+Kia Rio K3 2015 9.png"
+    ]
+  },
+  {
+    "id": 133,
+    "name": "Kia Sorento 2006 - 2009 9",
+    "category_id": 34,
+    "year_from": 2006,
+    "year_to": 2009,
+    "images": [
+      "img/productos/Kia Sorento 2006 - 2009   9.png",
+      "img/productos-ia/+Kia Sorento 2006 - 2009 9.png"
+    ]
+  },
+  {
+    "id": 134,
+    "name": "Kia sorento 2009 - 2012 10",
+    "category_id": 34,
+    "year_from": 2009,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Kia sorento 2009 - 2012  10.png",
+      "img/productos-ia/+Kia sorento 2009 - 2012 10.png"
+    ]
+  },
+  {
+    "id": 135,
+    "name": "Kia Soul 2019 9",
+    "category_id": 73,
+    "year_from": 2019,
+    "year_to": null,
+    "images": [
+      "img/productos/Kia Soul 2019   9.png",
+      "img/productos-ia/+Kia Soul 2019 9.png"
+    ]
+  },
+  {
+    "id": 136,
+    "name": "Kia sportage 2005 - 2009 9",
+    "category_id": 74,
+    "year_from": 2005,
+    "year_to": 2009,
+    "images": [
+      "img/productos/Kia sportage 2005 - 2009  9.png",
+      "img/productos-ia/+Kia sportage 2005 - 2009 9.png"
+    ]
+  },
+  {
+    "id": 137,
+    "name": "Kia sportage 2010 - 2015 9",
+    "category_id": 74,
+    "year_from": 2010,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Kia sportage 2010 - 2015   9.png",
+      "img/productos-ia/+Kia sportage 2010 - 2015 9.png"
+    ]
+  },
+  {
+    "id": 138,
+    "name": "Kia sportage QL KX5 2015 - 2018 9",
+    "category_id": 74,
+    "year_from": 2015,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Kia sportage QL KX5 2015 - 2018   9.png",
+      "img/productos-ia/+Kia sportage QL KX5 2015 - 2018 9.png"
+    ]
+  },
+  {
+    "id": 139,
+    "name": "Nissan Pathfinder 2012 - 2020 9",
+    "category_id": 75,
+    "year_from": 2012,
+    "year_to": 2020,
+    "images": [
+      "img/productos/Nissan Pathfinder 2012 - 2020   9.png",
+      "img/productos-ia/+Nissan Pathfinder 2012 - 2020 9.png"
+    ]
+  },
+  {
+    "id": 140,
+    "name": "Suzuki Jimmy 2018 9",
+    "category_id": 76,
+    "year_from": 2018,
+    "year_to": null,
+    "images": [
+      "img/productos/Suzuki Jimmy 2018   9.png",
+      "img/productos-ia/+Suzuki Jimmy 2018 9.png"
+    ]
+  },
+  {
+    "id": 141,
+    "name": "FORD C-MAX KUGA ECOSPORT 2011-2018 9",
+    "category_id": 77,
+    "year_from": 2011,
+    "year_to": 2018,
+    "images": [
+      "img/productos/FORD C-MAX KUGA ECOSPORT 2011-2018  9.png",
+      "img/productos-ia/+Ford C - MAX kuga Ecosport 2011 - 2018 9.png"
+    ]
+  },
+  {
+    "id": 142,
+    "name": "Ford Escape kuga explore 2007 - 2012 9",
+    "category_id": 15,
+    "year_from": 2007,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Ford Escape kuga explore 2007 - 2012   9.png",
+      "img/productos-ia/+Ford Escape kuga explore 2007 - 2012 9.png"
+    ]
+  },
+  {
+    "id": 143,
+    "name": "Ford Focus 3 2012 - 2019 9.",
+    "category_id": 78,
+    "year_from": 2012,
+    "year_to": 2019,
+    "images": [
+      "img/productos/Ford Focus 3 2012 - 2019   9.png",
+      "img/productos-ia/+Ford Focus 3 2012 - 2019 9.png"
+    ]
+  },
+  {
+    "id": 144,
+    "name": "Ford Focus 2009 9 Manual",
+    "category_id": 78,
+    "year_from": 2009,
+    "year_to": null,
+    "images": [
+      "img/productos/Ford Focus 2009   9 Manual.png",
+      "img/productos-ia/+Ford Focus 2009   9 Manual.png"
+    ]
+  },
+  {
+    "id": 145,
+    "name": "Ford Focus 2009 9 Digital",
+    "category_id": 78,
+    "year_from": 2009,
+    "year_to": null,
+    "images": [
+      "img/productos/Ford Focus 2009  9 Digital.png",
+      "img/productos-ia/+Ford Focus 2009  9 Digital.png"
+    ]
+  },
+  {
+    "id": 146,
+    "name": "Ford Focus 2019 10",
+    "category_id": 78,
+    "year_from": 2019,
+    "year_to": null,
+    "images": [
+      "img/productos/Ford Focus 2019   10.png",
+      "img/productos-ia/+Ford Focus 2019 10.png"
+    ]
+  },
+  {
+    "id": 147,
+    "name": "Ford Ranger 2015+ 9",
+    "category_id": 79,
+    "year_from": 2015,
+    "year_to": null,
+    "images": [
+      "img/productos/Ford Ranger 2015+  9.png",
+      "img/productos-ia/+Ford Ranger 2015+   9.png"
+    ]
+  },
+  {
+    "id": 148,
+    "name": "Ford Ranger edge everest 2015 - 2019 9",
+    "category_id": 79,
+    "year_from": 2015,
+    "year_to": 2019,
+    "images": [
+      "img/productos/Ford Ranger edge everest 2015 - 2039   9.png",
+      "img/productos-ia/+Ford Ranger edge everest 2015 - 2039   9.png"
+    ]
+  },
+  {
+    "id": 149,
+    "name": "Ford Ranger F250 2011 - 2015 9",
+    "category_id": 79,
+    "year_from": 2011,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Ford Ranger F250 2011 - 2015   9.png",
+      "img/productos-ia/+Ford Ranger F250 2011 - 2015   9.png"
+    ]
+  },
+  {
+    "id": 150,
+    "name": "Ford Ranger F250 2011 - 2015 9",
+    "category_id": 79,
+    "year_from": 2011,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Ford Ranger F250 2011 - 2015  9.png",
+      "img/productos-ia/+Ford Ranger F250 2011 sin botones - 2015  9.png"
+    ]
+  },
+  {
+    "id": 151,
+    "name": "Ford Raptor F150 2008 - 2014 9",
+    "category_id": 80,
+    "year_from": 2008,
+    "year_to": 2014,
+    "images": [
+      "img/productos/Ford Raptor F150 2008 - 2014  9  img1.png",
+      "img/productos/Ford Raptor F150 2008 - 2014  9  img2.png",
+      "img/productos-ia/+Ford Raptor F150 2008 - 2014 9.png"
+    ]
+  },
+  {
+    "id": 152,
+    "name": "Ford Transit Tourneo Custom 2015 - 2019 9",
+    "category_id": 81,
+    "year_from": 2015,
+    "year_to": 2019,
+    "images": [
+      "img/productos/Ford Transit Tourneo Custom 2015 - 2019  9.png",
+      "img/productos-ia/+Ford Transit Tourneo Custom 2015 - 2019 9.png"
+    ]
+  },
+  {
+    "id": 153,
+    "name": "Hyundai accent Verna 2010 - 2016 9",
+    "category_id": 65,
+    "year_from": 2010,
+    "year_to": 2016,
+    "images": [
+      "img/productos/Hyundai accent Verna 2010 - 2016   9.png",
+      "img/productos-ia/+Hyundai accent Verna 2010 - 2016 9.png"
+    ]
+  },
+  {
+    "id": 154,
+    "name": "Hyundai Elantra 2015 - 2018 9",
+    "category_id": 24,
+    "year_from": 2015,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Hyundai Elantra 2015 - 2018    9.png",
+      "img/productos-ia/+Hyundai Elantra 2015 - 2018 9.png"
+    ]
+  },
+  {
+    "id": 155,
+    "name": "Isuzu D-MAX 2015-2018 9",
+    "category_id": 27,
+    "year_from": 2015,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Isuzu D-MAX 2015-2018  9.png",
+      "img/productos-ia/+Isuzu D-MAX 2015 - 2018 9.png"
+    ]
+  },
+  {
+    "id": 156,
+    "name": "Jeep Cherokee Wrangler 2011 - 2015 10",
+    "category_id": 82,
+    "year_from": 2011,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Jeep Cherokee Wrangler 2011 - 2015  10.png",
+      "img/productos-ia/+Jeep Cherokee Wrangler 2011 - 2015  10.png"
+    ]
+  },
+  {
+    "id": 157,
+    "name": "Jeep Cherokee Wrangler 2015 - 2017 10",
+    "category_id": 82,
+    "year_from": 2015,
+    "year_to": 2017,
+    "images": [
+      "img/productos/Jeep Cherokee Wrangler 2015 - 2017  10.png",
+      "img/productos-ia/+Jeep Cherokee Wrangler 2015 - 2017  10.png"
+    ]
+  },
+  {
+    "id": 158,
+    "name": "Kia K2 2012 - 2016 9",
+    "category_id": 83,
+    "year_from": 2012,
+    "year_to": 2016,
+    "images": [
+      "img/productos/Kia K2 2012 - 2016    9.png",
+      "img/productos-ia/+Kia K2 2012 - 2016 9.png"
+    ]
+  },
+  {
+    "id": 159,
+    "name": "Kia Rio 2005 - 2007 9",
+    "category_id": 72,
+    "year_from": 2005,
+    "year_to": 2007,
+    "images": [
+      "img/productos/Kia Rio 2005 - 2007   9.png",
+      "img/productos-ia/+Kia Rio 2005 - 2007 9.png"
+    ]
+  },
+  {
+    "id": 160,
+    "name": "Kia Rio 2006 9",
+    "category_id": 72,
+    "year_from": 2006,
+    "year_to": null,
+    "images": [
+      "img/productos/Kia Rio 2006    9.png",
+      "img/productos-ia/+Kia Rio 2006 9.png"
+    ]
+  },
+  {
+    "id": 161,
+    "name": "Kia Sonata 8 2011 - 2014",
+    "category_id": 84,
+    "year_from": 2011,
+    "year_to": 2014,
+    "images": [
+      "img/productos/Kia Sonata 8 2011 - 2014   9.png",
+      "img/productos-ia/+Kia Sonata 8 2011 - 2014 9.png"
+    ]
+  },
+  {
+    "id": 162,
+    "name": "Kia Sorento 2012 - 2015 9",
+    "category_id": 34,
+    "year_from": 2012,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Kia Sorento 2012 - 2015   9.png",
+      "img/productos-ia/+Kia Sorento 2012 - 2015 9.png"
+    ]
+  },
+  {
+    "id": 163,
+    "name": "Kia Sorento 2020 10",
+    "category_id": 34,
+    "year_from": 2020,
+    "year_to": null,
+    "images": [
+      "img/productos/Kia Sorento 2020  10.png",
+      "img/productos-ia/+Kia Sorento 2020 10.png"
+    ]
+  },
+  {
+    "id": 164,
+    "name": "Kia Sportage internacional edition 2005 - 2010 9",
+    "category_id": 74,
+    "year_from": 2005,
+    "year_to": 2010,
+    "images": [
+      "img/productos/Kia Sportage internacional edition 2005 - 2010   9.png",
+      "img/productos-ia/+Kia Sportage internacional edition 2005 - 2010 9.png"
+    ]
+  },
+  {
+    "id": 165,
+    "name": "Mitsubishi Galant 2004 - 2012 9",
+    "category_id": 85,
+    "year_from": 2004,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Mitsubishi Galant 2004 - 2012   9.png",
+      "img/productos-ia/+Mitsubishi Galant 2004 - 2012 9.png"
+    ]
+  },
+  {
+    "id": 166,
+    "name": "Mitsubishi Lancer 10 2010 - 2016 10",
+    "category_id": 86,
+    "year_from": 2010,
+    "year_to": 2016,
+    "images": [
+      "img/productos/Mitsubishi Lancer 10 2010 - 2016  10.png",
+      "img/productos-ia/+Mitsubishi Lancer 10 2010 - 2016  10.png"
+    ]
+  },
+  {
+    "id": 167,
+    "name": "Mitsubishi Lancer 1994+ 9",
+    "category_id": 86,
+    "year_from": 1994,
+    "year_to": null,
+    "images": [
+      "img/productos/Mitsubishi Lancer 1994+   9.png",
+      "img/productos-ia/+Mitsubishi Lancer 1994+  9.png"
+    ]
+  },
+  {
+    "id": 168,
+    "name": "Mitsubishi Lancer 2006 - 2010 9",
+    "category_id": 86,
+    "year_from": 2006,
+    "year_to": 2010,
+    "images": [
+      "img/productos/Mitsubishi Lancer 2006 - 2010   9.png",
+      "img/productos-ia/+Mitsubishi Lancer 2006 - 2010   9.png"
+    ]
+  },
+  {
+    "id": 169,
+    "name": "Mitsubishi Lancer IX 2007 - 2015 9",
+    "category_id": 86,
+    "year_from": 2007,
+    "year_to": 2015,
+    "images": [
+      "img/productos/Mitsubishi Lancer IX 2007 - 2015   9.png",
+      "img/productos-ia/+Mitsubishi Lancer 2006 - 2010  9.png"
+    ]
+  },
+  {
+    "id": 170,
+    "name": "Mitsubishi Mirage 2012 - 2018 9",
+    "category_id": 87,
+    "year_from": 2012,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Mitsubishi Mirage 2012 - 2018   9.png",
+      "img/productos-ia/+Mitsubishi Mirage 2012 - 2018  9.png"
+    ]
+  },
+  {
+    "id": 171,
+    "name": "Mitsubishi Outlander 2001 - 2005 9",
+    "category_id": 88,
+    "year_from": 2001,
+    "year_to": 2005,
+    "images": [
+      "img/productos/Mitsubishi Outlander 2001 - 2005  9.png",
+      "img/productos-ia/+Mitsubishi Outlander 2001 - 2005   9.png"
+    ]
+  },
+  {
+    "id": 172,
+    "name": "Mitsubishi Outlander 2006 - 2012 9",
+    "category_id": 88,
+    "year_from": 2006,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Mitsubishi Outlander 2006 - 2012  9.png",
+      "img/productos-ia/+Mitsubishi Outlander 2006 - 2012   9.png"
+    ]
+  },
+  {
+    "id": 173,
+    "name": "Mitsubishi Outlander 2010 - 2017 10",
+    "category_id": 88,
+    "year_from": 2010,
+    "year_to": 2017,
+    "images": [
+      "img/productos/Mitsubishi Outlander 2010 - 2017  10.png",
+      "img/productos-ia/+Mitsubishi Outlander 2010 - 2017 10.png"
+    ]
+  },
+  {
+    "id": 174,
+    "name": "Mitsubishi Outlander 2020 10",
+    "category_id": 88,
+    "year_from": 2020,
+    "year_to": null,
+    "images": [
+      "img/productos/Mitsubishi Outlander 2020   10.png",
+      "img/productos-ia/+Mitsubishi Outlander 2020   10.png"
+    ]
+  },
+  {
+    "id": 175,
+    "name": "Mitsubishi Pajero Montero 1991 - 12 2009 - 13 9",
+    "category_id": 89,
+    "year_from": 1991,
+    "year_to": 2009,
+    "images": [
+      "img/productos/Mitsubishi Pajero  Montero 1991 - 12  2009 - 13  9.png",
+      "img/productos-ia/+Mitsubishi Pajero  Montero 1991 - 12  2009 - 13  9.png"
+    ]
+  },
+  {
+    "id": 176,
+    "name": "Mitsubishi Pajero 2006 - 2012 9",
+    "category_id": 89,
+    "year_from": 2006,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Mitsubishi Pajero 2006 - 2012  9.png",
+      "img/productos-ia/+Mitsubishi Pajero 2006 - 2012  9.png"
+    ]
+  },
+  {
+    "id": 177,
+    "name": "Mitsubishi Pajero Sport L200 triton 2008 - 2016 9",
+    "category_id": 90,
+    "year_from": 2008,
+    "year_to": 2016,
+    "images": [
+      "img/productos/Mitsubishi Pajero Sport  L200  triton  2008 - 2016  9.png",
+      "img/productos-ia/+Mitsubishi Pajero Sport L200 triton  2008 - 2016 9.png"
+    ]
+  },
+  {
+    "id": 178,
+    "name": "Mitsubishi Triton 2015 9",
+    "category_id": 91,
+    "year_from": 2015,
+    "year_to": null,
+    "images": [
+      "img/productos/Mitsubishi Triton 2015   9.png",
+      "img/productos-ia/+Mitsubishi Triton 2015  9.png"
+    ]
+  },
+  {
+    "id": 179,
+    "name": "Mitsubishi Triton L200 2024+ 9",
+    "category_id": 91,
+    "year_from": 2024,
+    "year_to": null,
+    "images": [
+      "img/productos/Mitsubishi Triton L200 2024+   9.png",
+      "img/productos-ia/+Mitsubishi Triton L200 2024+  9.png"
+    ]
+  },
+  {
+    "id": 180,
+    "name": "Nissan Tiida 2009 - 2011 9",
+    "category_id": 92,
+    "year_from": 2009,
+    "year_to": 2011,
+    "images": [
+      "img/productos/Nissan Tiida 2009 - 2011   9.png",
+      "img/productos-ia/+Nissan Tiida 2009 - 2011 9.png"
+    ]
+  },
+  {
+    "id": 181,
+    "name": "Subaru Forester 3 Impreza GH GE 2007 2013 9",
+    "category_id": 93,
+    "year_from": 2007,
+    "year_to": 2013,
+    "images": [
+      "img/productos/Subaru Forester 3  Impreza GH GE 2007 2013   9.png",
+      "img/productos-ia/+Subaru Forester 3 Impreza GH GE 2007 2013 9.png"
+    ]
+  },
+  {
+    "id": 182,
+    "name": "Suzuki C celerio con puerto de aire acondicionado 2014 - 2019 9",
+    "category_id": 94,
+    "year_from": 2014,
+    "year_to": 2019,
+    "images": [
+      "img/productos/Suzuki C celerio con puerto de aire acondicionado 2014 - 2019   9.png",
+      "img/productos-ia/+Suzuki C celerio con puerto de aire acondicionado 2014 - 2019 9.png"
+    ]
+  },
+  {
+    "id": 183,
+    "name": "Suzuki S-presso 2019 - 2020 9",
+    "category_id": 95,
+    "year_from": 2019,
+    "year_to": 2020,
+    "images": [
+      "img/productos/Suzuki S-presso 2019 - 2020   9.png",
+      "img/productos-ia/+Suzuki S-presso 2019 - 2020 9.png"
+    ]
+  },
+  {
+    "id": 184,
+    "name": "Suzuki swift 2017 9",
+    "category_id": 96,
+    "year_from": 2017,
+    "year_to": null,
+    "images": [
+      "img/productos/Suzuki swift 2017  9.png",
+      "img/productos-ia/+Suzuki swift 2017 9.png"
+    ]
+  },
+  {
+    "id": 185,
+    "name": "Toyota Land Cruiser Prado 150 2009 - 2013 9",
+    "category_id": 58,
+    "year_from": 2009,
+    "year_to": 2013,
+    "images": [
+      "img/productos/Toyota Land Cruiser Prado 150 2009 - 2013    9.png",
+      "img/productos-ia/+Toyota Land Cruiser Prado 150 2009 - 2013 9.png"
+    ]
+  },
+  {
+    "id": 186,
+    "name": "Toyota Land Cruiser Prado 2014 - 2017 10",
+    "category_id": 58,
+    "year_from": 2014,
+    "year_to": 2017,
+    "images": [
+      "img/productos/Toyota Land Cruiser Prado 2014 - 2017   10.png",
+      "img/productos-ia/+Toyota Land Cruiser Prado 2014 - 2017   10.png"
+    ]
+  },
+  {
+    "id": 187,
+    "name": "Toyota Land Cruiser Prado 2018 + 10",
+    "category_id": 58,
+    "year_from": 2018,
+    "year_to": null,
+    "images": [
+      "img/productos/Toyota Land Cruiser Prado 2018 +   10.png",
+      "img/productos-ia/+Toyota Land Cruiser Prado 2018 +  10.png"
+    ]
+  },
+  {
+    "id": 189,
+    "name": "Hyundai i30 2007 - 2011 9",
+    "category_id": 98,
+    "year_from": 2007,
+    "year_to": 2011,
+    "images": [
+      "img/productos/Hyundai i30 2007 - 2011  9.png",
+      "img/productos-ia/Hyundai i30 2007 - 2011 9.png"
+    ]
+  },
+  {
+    "id": 190,
+    "name": "Chevrolet aveo 2011 9",
+    "category_id": 99,
+    "year_from": 2011,
+    "year_to": null,
+    "images": [
+      "img/productos/Chevrolet aveo 2011   9.png"
+    ]
+  },
+  {
+    "id": 191,
+    "name": "Chevrolet Cruze 2013 9",
+    "category_id": 2,
+    "year_from": 2013,
+    "year_to": null,
+    "images": [
+      "img/productos/Chevrolet Cruze 2013   9.png"
+    ]
+  },
+  {
+    "id": 192,
+    "name": "Chevrolet Cruze 2015 9",
+    "category_id": 2,
+    "year_from": 2015,
+    "year_to": null,
+    "images": [
+      "img/productos/Chevrolet Cruze 2015  9.png"
+    ]
+  },
+  {
+    "id": 193,
+    "name": "Ford C - MAX Ecosport 2011 - 2018 9",
+    "category_id": 77,
+    "year_from": 2011,
+    "year_to": 2018,
+    "images": [
+      "img/productos/Ford C - MAX Ecosport 2011 - 2018   9.png"
+    ]
+  },
+  {
+    "id": 194,
+    "name": "Ford Fiesta 2009 - 2014 9",
+    "category_id": 100,
+    "year_from": 2009,
+    "year_to": 2014,
+    "images": [
+      "img/productos/Ford Fiesta 2009 - 2014   9.png"
+    ]
+  },
+  {
+    "id": 195,
+    "name": "Ford Raptor F150 2008 - 2014 9",
+    "category_id": 80,
+    "year_from": 2008,
+    "year_to": 2014,
+    "images": [
+      "img/productos/Ford Raptor F150 2008 - 2014  9  img3.png"
+    ]
+  },
+  {
+    "id": 196,
+    "name": "Honda civic 1996 - 2000 version americana 9",
+    "category_id": 19,
+    "year_from": 1996,
+    "year_to": 2000,
+    "images": [
+      "img/productos/Honda civic 1996 - 2000 version americana   9.png"
+    ]
+  },
+  {
+    "id": 197,
+    "name": "Honda Civic 2006 - 2011 10",
+    "category_id": 19,
+    "year_from": 2006,
+    "year_to": 2011,
+    "images": [
+      "img/productos/Honda Civic 2006 - 2011    10.png"
+    ]
+  },
+  {
+    "id": 198,
+    "name": "Hyundai Elantra 2004 - 2012",
+    "category_id": 24,
+    "year_from": 2004,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Hyundai Elantra 2004 - 2012.png"
+    ]
+  },
+  {
+    "id": 199,
+    "name": "Hyundai Santa Fe 2019 10",
+    "category_id": 25,
+    "year_from": 2019,
+    "year_to": null,
+    "images": [
+      "img/productos/Hyundai Santa Fe 2019  10.png"
+    ]
+  },
+  {
+    "id": 200,
+    "name": "JAC refine S5 2012 - 2017 9",
+    "category_id": 101,
+    "year_from": 2012,
+    "year_to": 2017,
+    "images": [
+      "img/productos/JAC refine S5 2012 - 2017   9.png"
+    ]
+  },
+  {
+    "id": 201,
+    "name": "Kia cerato forte 2005 - 2012 9",
+    "category_id": 102,
+    "year_from": 2005,
+    "year_to": 2012,
+    "images": [
+      "img/productos/Kia cerato forte 2005 - 2012  9.png"
+    ]
+  },
+  {
+    "id": 202,
+    "name": "Kia Rio 2005 - 2007 9",
+    "category_id": 72,
+    "year_from": 2005,
+    "year_to": 2007,
+    "images": [
+      "img/productos/Kia Rio 2005 - 2007  9.png"
+    ]
+  },
+  {
+    "id": 203,
+    "name": "Kia Rio 2020 9",
+    "category_id": 72,
+    "year_from": 2020,
+    "year_to": null,
+    "images": [
+      "img/productos/Kia Rio 2020   9.png"
+    ]
+  },
+  {
+    "id": 204,
+    "name": "Kia sorento 2004 - 2008 pantalla vertical 9",
+    "category_id": 34,
+    "year_from": 2004,
+    "year_to": 2008,
+    "images": [
+      "img/productos/Kia sorento 2004 - 2008  pantalla vertical 9.png"
+    ]
+  },
+  {
+    "id": 205,
+    "name": "Kia Sorento 2013 9",
+    "category_id": 34,
+    "year_from": 2013,
+    "year_to": null,
+    "images": [
+      "img/productos/Kia Sorento 2013   9.png"
+    ]
+  },
+  {
+    "id": 206,
+    "name": "Moldura aire acondicionado Toyota corolla 2007 - 2013",
+    "category_id": 50,
+    "year_from": 2007,
+    "year_to": 2013,
+    "images": [
+      "img/productos/Moldura aire acondicionado toyota corolla 2007 - 2013.png"
+    ]
+  },
+  {
+    "id": 207,
+    "name": "Moldura de aire acondicionado Toyota Prado 2002 - 2009",
+    "category_id": 103,
+    "year_from": null,
+    "year_to": null,
+    "images": [
+      "img/productos/Moldura de aire acondicionado Toyota Prado 2002 - 2009.png"
+    ]
+  },
+  {
+    "id": 208,
+    "name": "Toyota Prado LC120 2003 - 2009 9",
+    "category_id": 103,
+    "year_from": 2003,
+    "year_to": 2009,
+    "images": [
+      "img/productos/Toyota Prado LC120 2003 - 2009   9.png",
+      "img/productos-ia/+Toyota Prado LC120 2003 - 2009    9.png"
+    ]
+  },
+  {
+    "id": 209,
+    "name": "Nissan sentra 2001 - 2006 10",
+    "category_id": 48,
+    "year_from": 2001,
+    "year_to": 2006,
+    "images": [
+      "img/productos/Nissan sentra 2001 - 2006   10  img2.png",
+      "img/productos/Nissan sentra 2001 - 2006   10  img1.png"
+    ]
+  },
+  {
+    "id": 210,
+    "name": "Nissan Versa 2015 - 2019 10",
+    "category_id": 104,
+    "year_from": 2015,
+    "year_to": 2019,
+    "images": [
+      "img/productos/Nissan Versa 2015 - 2019   10.png"
+    ]
+  },
+  {
+    "id": 211,
+    "name": "Suzuki big dipper wagonr 2014 9",
+    "category_id": 105,
+    "year_from": 2014,
+    "year_to": null,
+    "images": [
+      "img/productos/Suzuki big dipper wagonr 2014   9.png"
+    ]
+  },
+  {
+    "id": 212,
+    "name": "Suzuki S cross 2014 - 2017 9",
+    "category_id": 106,
+    "year_from": null,
+    "year_to": null,
+    "images": [
+      "img/productos/Suzuki S cross 2014 - 2017    9.png"
+    ]
+  },
+  {
+    "id": 213,
+    "name": "Tapadera corolla 2008 - 2013 + rejillas +reloj",
+    "category_id": 50,
+    "year_from": 2008,
+    "year_to": 2013,
+    "images": [
+      "img/productos/Tapadera corolla 2008 - 2013 + rejillas +reloj.png"
+    ]
+  },
+  {
+    "id": 214,
+    "name": "TOYOTA CAMRY 2002-2005 9",
+    "category_id": 53,
+    "year_from": 2002,
+    "year_to": 2005,
+    "images": [
+      "img/productos/TOYOTA CAMRY 2002-2005  9.png"
+    ]
+  },
+  {
+    "id": 215,
+    "name": "Toyota corolla 1995 - 2001 9",
+    "category_id": 50,
+    "year_from": 1995,
+    "year_to": 2001,
+    "images": [
+      "img/productos/Toyota corolla 1995 - 2001  9 img 1.png"
+    ]
+  },
+  {
+    "id": 216,
+    "name": "TOYOTA HIACE 2005-2018 10",
+    "category_id": 55,
+    "year_from": 2005,
+    "year_to": 2018,
+    "images": [
+      "img/productos/TOYOTA HIACE 2005-2018  10.png"
+    ]
+  },
+  {
+    "id": 217,
+    "name": "Universal",
+    "category_id": 13,
+    "year_from": null,
+    "year_to": null,
+    "images": [
+      "img/productos/Universal.png"
+    ]
+  },
+  {
+    "id": 218,
+    "name": "Volskswagen Golf 5 2004 - 2008 9",
+    "category_id": 107,
+    "year_from": 2004,
+    "year_to": 2008,
+    "images": [
+      "img/productos/Volskswagen Golf 5 2004 - 2008  9.png"
+    ]
+  }
+]

@@ -1,0 +1,1018 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin · Tecno Oriental</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="../css/main.css">
+  <style>
+    .hidden { display: none !important; }
+
+    /* Login */
+    .login-screen { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; z-index: 999; background: var(--bg); padding: 1rem; }
+    .login-box { background: var(--card); border: 1px solid var(--border); border-radius: 22px; padding: 2.5rem; width: 100%; max-width: 380px; box-shadow: 0 24px 64px rgba(0,0,0,.6), 0 0 50px var(--red-glow); animation: slideUp .4s ease; }
+    @keyframes slideUp { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+    .login-box .logo { justify-content: center; margin-bottom: .3rem; }
+    .login-sub { text-align: center; font-size: .85rem; color: var(--light); margin-bottom: 1.8rem; }
+    .login-hint { font-size: .75rem; color: var(--light); text-align: center; margin-top: 1rem; }
+
+    /* Barra superior */
+    .adm-top { background: rgba(10,10,11,.9); border-bottom: 1px solid var(--border); position: sticky; top: 0; z-index: 100; backdrop-filter: blur(12px); }
+    .adm-top-inner { max-width: 1100px; margin: 0 auto; padding: .8rem 1.25rem; display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+    .adm-actions { display: flex; gap: .5rem; }
+    .adm-main { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; }
+
+    /* Pestañas */
+    .tabs { display: flex; gap: .4rem; margin-bottom: 1.3rem; border-bottom: 1px solid var(--border); overflow-x: auto; }
+    .tab { background: none; border: none; color: var(--mid); padding: .8rem 1.2rem; font-weight: 600; font-size: .9rem; cursor: pointer; border-bottom: 3px solid transparent; white-space: nowrap; font-family: var(--font-body); }
+    .tab:hover { color: var(--text); }
+    .tab.active { color: var(--red-2); border-bottom-color: var(--red); }
+    .tab .n { background: var(--card-2); color: var(--mid); font-size: .72rem; padding: .1rem .5rem; border-radius: 50px; margin-left: .4rem; }
+
+    /* Sincronización */
+    .sync-bar { display: flex; align-items: center; gap: .8rem; flex-wrap: wrap; background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: .9rem 1.1rem; margin-bottom: 1.3rem; }
+    .sync-bar.pending { border-color: rgba(255,176,32,.5); background: rgba(255,176,32,.06); }
+    .sync-info { flex: 1; min-width: 220px; font-size: .84rem; color: var(--mid); line-height: 1.5; }
+    .sync-info strong { color: var(--text); }
+    .sync-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: #34c759; margin-right: .45rem; vertical-align: middle; }
+    .sync-bar.pending .sync-dot { background: #ffb020; }
+    .sync-actions { display: flex; gap: .5rem; flex-wrap: wrap; }
+
+    /* Paneles y tablas */
+    .panel { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.3rem; }
+    .panel-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-bottom: 1.1rem; flex-wrap: wrap; }
+    .panel-head h2 { font-family: var(--font-display); text-transform: uppercase; letter-spacing: 1px; font-size: 1.25rem; }
+    .toolbar { display: flex; gap: .6rem; flex-wrap: wrap; margin-bottom: 1.1rem; }
+    .toolbar .form-control { width: auto; min-width: 170px; flex: 1; }
+    table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+    th { text-align: left; padding: .7rem .9rem; border-bottom: 2px solid var(--border); font-size: .7rem; font-weight: 700; text-transform: uppercase; letter-spacing: .8px; color: var(--light); }
+    td { padding: .8rem .9rem; border-bottom: 1px solid var(--border); color: var(--mid); vertical-align: middle; }
+    tr:last-child td { border-bottom: none; }
+    td strong { color: var(--text); }
+    td img.thumb { width: 52px; height: 40px; object-fit: cover; border-radius: 6px; background: var(--bg-2); }
+    .thumbs { display: flex; gap: .3rem; }
+    .row-actions { display: flex; gap: .4rem; justify-content: flex-end; }
+    .row-actions button { background: none; border: none; cursor: pointer; font-size: .95rem; padding: .35rem; color: var(--mid); }
+    .row-actions .edit-btn:hover { color: var(--red-2); }
+    .row-actions .del-btn:hover { color: #ff6b6b; }
+    .empty-msg { color: var(--light); text-align: center; padding: 2.5rem 1rem; }
+
+    .cat-group { border: 1px solid var(--border); border-radius: 12px; margin-bottom: .9rem; overflow: hidden; }
+    .cat-group-head { display: flex; align-items: center; gap: .6rem; padding: .85rem 1.1rem; background: var(--bg-2); cursor: pointer; user-select: none; }
+    .cat-group-chevron { color: var(--light); font-size: .75rem; transition: transform .2s; }
+    .cat-group.collapsed .cat-group-chevron { transform: rotate(-90deg); }
+    .cat-group.collapsed .cat-group-body { display: none; }
+    .cat-group-name { font-family: var(--font-display); letter-spacing: .5px; font-size: 1rem; }
+    .cat-group-name small { color: var(--red-2); font-family: var(--font-body); font-weight: 700; font-size: .7rem; letter-spacing: 1.2px; text-transform: uppercase; margin-right: .5rem; }
+    .cat-group-count { margin-left: auto; font-size: .76rem; color: var(--light); background: var(--card); border: 1px solid var(--border); padding: .12rem .6rem; border-radius: 50px; }
+
+    /* Modal */
+    .modal-overlay { display: none; position: fixed; inset: 0; background: rgba(0,0,0,.7); z-index: 1000; align-items: center; justify-content: center; padding: 1rem; }
+    .modal-overlay.show { display: flex; }
+    .modal-box { background: var(--card); border: 1px solid var(--border); border-radius: 16px; width: 100%; max-width: 560px; max-height: 92vh; overflow-y: auto; box-shadow: 0 24px 64px rgba(0,0,0,.7); animation: slideUp .3s ease; }
+    .modal-head { display: flex; justify-content: space-between; align-items: center; padding: 1.1rem 1.5rem; border-bottom: 1px solid var(--border); position: sticky; top: 0; background: var(--card); z-index: 1; }
+    .modal-title { font-family: var(--font-display); text-transform: uppercase; letter-spacing: 1px; font-size: 1.15rem; }
+    .modal-close { background: none; border: none; font-size: 1.1rem; color: var(--mid); cursor: pointer; }
+    .modal-body { padding: 1.5rem; }
+    .form-row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .hint { font-size: .75rem; color: var(--light); margin-top: .35rem; }
+
+    /* Fotos */
+    .drop-zone { border: 2px dashed var(--border); border-radius: var(--radius-sm); padding: 1.4rem 1rem; text-align: center; color: var(--light); font-size: .85rem; cursor: pointer; transition: all .2s; margin-bottom: .75rem; }
+    .drop-zone.dragover { border-color: var(--red); background: var(--red-glow); color: var(--text); }
+    .drop-zone i { font-size: 1.5rem; display: block; margin-bottom: .4rem; color: var(--red-2); }
+    .drop-zone-link { color: var(--red-2); font-weight: 600; text-decoration: underline; }
+    .img-row { display: flex; gap: .6rem; margin-bottom: .5rem; align-items: center; background: var(--bg-2); border: 1px solid var(--border); border-radius: 8px; padding: .4rem .5rem; }
+    .img-row img { width: 54px; height: 42px; object-fit: cover; border-radius: 6px; flex-shrink: 0; }
+    .img-row .meta { flex: 1; min-width: 0; font-size: .75rem; color: var(--mid); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .img-row .meta b { color: var(--red-2); font-size: .68rem; letter-spacing: 1px; text-transform: uppercase; margin-right: .4rem; }
+    .img-row button { background: none; border: none; color: var(--mid); cursor: pointer; font-size: .9rem; padding: .3rem; }
+    .img-row button:hover { color: var(--red-2); }
+    .img-row .rm:hover { color: #ff6b6b; }
+
+    /* Selector de fotos del proyecto */
+    #pickerOverlay { z-index: 1100; }
+    .pick-status { display: flex; align-items: center; gap: .6rem; flex-wrap: wrap; font-size: .84rem; color: var(--mid); background: var(--bg-2); border: 1px solid var(--border); border-radius: 10px; padding: .7rem .9rem; margin-bottom: .9rem; }
+    .pick-status .grow { flex: 1; min-width: 180px; line-height: 1.45; }
+    .pick-controls { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; margin-bottom: .9rem; }
+    .pick-controls .form-control { flex: 1; min-width: 160px; }
+    .pick-controls label { font-size: .8rem; color: var(--mid); display: flex; align-items: center; gap: .4rem; cursor: pointer; white-space: nowrap; }
+    .pick-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: .7rem; }
+    .pick-item { position: relative; border: 2px solid var(--border); border-radius: 10px; overflow: hidden; cursor: pointer; background: var(--bg-2); transition: border-color .15s, transform .15s; }
+    .pick-item:hover { border-color: var(--mid); transform: translateY(-2px); }
+    .pick-item img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+    .pick-item .pick-name { font-size: .66rem; color: var(--mid); padding: .35rem .45rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .pick-item .pick-check { position: absolute; top: .4rem; right: .4rem; font-size: 1.25rem; color: #fff; background: var(--red); border-radius: 50%; display: none; box-shadow: 0 0 10px var(--red-glow); }
+    .pick-item.sel { border-color: var(--red); box-shadow: 0 0 0 1px var(--red), 0 0 18px var(--red-glow); }
+    .pick-item.sel .pick-check { display: block; }
+    .pick-item.used img { opacity: .45; }
+    .pick-badge { position: absolute; left: .4rem; top: .4rem; font-size: .6rem; font-weight: 700; letter-spacing: .5px; text-transform: uppercase; padding: .12rem .45rem; border-radius: 50px; background: rgba(0,0,0,.75); color: var(--mid); }
+    .pick-badge.big { top: auto; bottom: 1.7rem; background: rgba(255,176,32,.9); color: #1a1200; }
+    .pick-foot { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border); position: sticky; bottom: -1.5rem; background: var(--card); padding-bottom: .2rem; }
+    .pick-foot span { font-size: .8rem; color: var(--light); }
+    .pick-tabs { display: flex; gap: .4rem; margin-bottom: .9rem; border-bottom: 1px solid var(--border); }
+    .pick-tab { background: none; border: none; color: var(--mid); padding: .6rem 1rem; font-weight: 600; font-size: .85rem; cursor: pointer; border-bottom: 3px solid transparent; font-family: var(--font-body); }
+    .pick-tab:hover { color: var(--text); }
+    .pick-tab.active { color: var(--red-2); border-bottom-color: var(--red); }
+    .pick-tab .n { background: var(--card-2); color: var(--mid); font-size: .7rem; padding: .1rem .5rem; border-radius: 50px; margin-left: .4rem; }
+    .pick-tip { font-size: .8rem; color: var(--mid); background: rgba(225,29,42,.08); border: 1px solid rgba(225,29,42,.3); border-radius: 10px; padding: .6rem .8rem; margin-bottom: .8rem; }
+    .pick-tip i { color: var(--red-2); margin-right: .3rem; }
+    .pick-item.best { border-color: #ffb020; box-shadow: 0 0 0 1px #ffb020, 0 0 18px rgba(255,176,32,.35); }
+    .pick-item.best.sel { border-color: var(--red); box-shadow: 0 0 0 1px var(--red), 0 0 18px var(--red-glow); }
+    .pick-badge.best-b { background: #ffb020; color: #1a1200; }
+    .new-hint { font-size: .75rem; color: #ffb020; margin-top: .3rem; min-height: 0; }
+    .btn[disabled] { opacity: .45; cursor: not-allowed; transform: none !important; box-shadow: none !important; }
+
+    @media (max-width: 640px) {
+      .form-row-2 { grid-template-columns: 1fr; }
+      .sync-actions { width: 100%; }
+      .sync-actions .btn { flex: 1; }
+      th:nth-child(n+4), td:nth-child(n+4) { }
+    }
+  </style>
+</head>
+<body>
+
+<!-- LOGIN -->
+<div class="login-screen" id="loginScreen">
+  <div class="login-box">
+    <div class="logo"><div class="logo-mark"><i class="fas fa-gear"></i></div><span>Tecno <em>Oriental</em></span></div>
+    <div class="login-sub">Modo administrador</div>
+    <form id="loginForm">
+      <div class="form-group"><input type="text" class="form-control" id="loginUser" placeholder="Usuario" required autocomplete="username"></div>
+      <div class="form-group"><input type="password" class="form-control" id="loginPass" placeholder="Contraseña" required autocomplete="current-password"></div>
+      <button type="submit" class="btn btn-primary btn-block"><i class="fas fa-right-to-bracket"></i> Entrar</button>
+    </form>
+    <div class="login-hint">Usuario: <strong>admin</strong> · Contraseña: <strong>admin123</strong></div>
+  </div>
+</div>
+
+<!-- PANEL -->
+<div id="adminPanel" class="hidden">
+  <header class="adm-top">
+    <div class="adm-top-inner">
+      <a href="../index.html" class="logo" target="_blank"><div class="logo-mark"><i class="fas fa-gear"></i></div><span>Admin <em>Autos</em></span></a>
+      <div class="adm-actions">
+        <a href="../index.html" target="_blank" class="btn btn-ghost btn-sm"><i class="fas fa-up-right-from-square"></i> Ver sitio</a>
+        <button class="btn btn-ghost btn-sm" onclick="logout()"><i class="fas fa-right-from-bracket"></i> Salir</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="adm-main">
+    <div id="syncBar"></div>
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-tab="products">Productos<span class="n" id="n-products">0</span></button>
+      <button class="tab" data-tab="categories">Modelos<span class="n" id="n-categories">0</span></button>
+      <button class="tab" data-tab="brands">Marcas<span class="n" id="n-brands">0</span></button>
+    </div>
+    <div id="tabContent"></div>
+  </main>
+</div>
+
+<input type="file" id="importZipInput" accept=".zip" hidden>
+
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal-box">
+    <div class="modal-head">
+      <span id="modalTitle" class="modal-title">Nuevo</span>
+      <button class="modal-close" onclick="closeModal()" aria-label="Cerrar"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- Selector de fotos del proyecto -->
+<div class="modal-overlay" id="pickerOverlay">
+  <div class="modal-box" style="max-width:780px;">
+    <div class="modal-head">
+      <span id="pickerTitle" class="modal-title">Elegir fotos</span>
+      <button class="modal-close" onclick="closePicker()" aria-label="Cerrar"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="modal-body" id="pickerBody"></div>
+  </div>
+</div>
+
+<script src="../js/store.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+  /* NOTA: este login solo es una barrera visual (corre en el navegador).
+     No pongas datos secretos en el sitio. Cambia usuario y contraseña aquí. */
+  const ADMIN_USER = 'admin';
+  const ADMIN_PASS = 'admin123';
+  const MAX_PHOTOS = 3;
+  const IMG_FOLDER = 'img/productos/';
+  const IMG_FOLDER_IA = 'img/productos-ia/';
+  let currentTab = 'products';
+  let prodFilter = { brand: '', q: '' };
+
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const compact = s => String(s ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '');
+
+  function showToast(msg, type = '') {
+    const t = document.createElement('div');
+    t.className = 'toast ' + type; t.textContent = msg;
+    document.body.appendChild(t);
+    requestAnimationFrame(() => t.classList.add('show'));
+    setTimeout(() => { t.classList.remove('show'); setTimeout(() => t.remove(), 300); }, 3500);
+  }
+  function formatBytes(b) { return b < 1024 ? b + ' B' : b < 1048576 ? (b / 1024).toFixed(0) + ' KB' : (b / 1048576).toFixed(1) + ' MB'; }
+
+  /* ---------- Sesión ---------- */
+  function enterAdmin() {
+    $('loginScreen').classList.add('hidden');
+    $('adminPanel').classList.remove('hidden');
+    renderAll();
+  }
+  $('loginForm').addEventListener('submit', e => {
+    e.preventDefault();
+    if ($('loginUser').value === ADMIN_USER && $('loginPass').value === ADMIN_PASS) {
+      sessionStorage.setItem('tecnoauto_admin', '1');
+      enterAdmin();
+    } else showToast('Credenciales incorrectas', 'error');
+  });
+  function logout() {
+    sessionStorage.removeItem('tecnoauto_admin');
+    $('adminPanel').classList.add('hidden');
+    $('loginScreen').classList.remove('hidden');
+  }
+
+  /* ---------- Pestañas ---------- */
+  document.querySelectorAll('.tab').forEach(btn => btn.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    currentTab = btn.dataset.tab;
+    renderTab();
+  }));
+
+  function renderAll() { renderTab(); renderSyncBar(); }
+  function renderTab() {
+    $('n-products').textContent = G9Store.getProducts().length;
+    $('n-categories').textContent = G9Store.getCategories().length;
+    $('n-brands').textContent = G9Store.getBrands().length;
+    if (currentTab === 'products') renderProducts();
+    else if (currentTab === 'categories') renderCategories();
+    else renderBrands();
+  }
+
+  /* ============ MARCAS ============ */
+  function renderBrands() {
+    const brands = G9Store.getBrands();
+    $('tabContent').innerHTML = `
+      <div class="panel">
+        <div class="panel-head"><h2>Marcas</h2><button class="btn btn-primary btn-sm" onclick="showBrandForm()"><i class="fas fa-plus"></i> Nueva marca</button></div>
+        ${brands.length ? `<table><thead><tr><th>Marca</th><th>Modelos</th><th></th></tr></thead><tbody>
+          ${brands.map(b => `<tr>
+            <td><strong>${esc(b.name)}</strong></td>
+            <td>${G9Store.getCategories({ brand_id: b.id }).length}</td>
+            <td><div class="row-actions">
+              <button class="edit-btn" onclick="showBrandForm(${b.id})" title="Editar"><i class="fas fa-pen"></i></button>
+              <button class="del-btn" onclick="deleteBrandConfirm(${b.id})" title="Eliminar"><i class="fas fa-trash"></i></button>
+            </div></td></tr>`).join('')}</tbody></table>`
+          : '<div class="empty-msg">Aún no hay marcas. Empieza agregando una (Honda, Toyota…).</div>'}
+      </div>`;
+  }
+  function showBrandForm(id = null) {
+    const b = id ? G9Store.getBrand(id) : null;
+    $('modalTitle').textContent = b ? 'Editar marca' : 'Nueva marca';
+    $('modalBody').innerHTML = `
+      <form id="brandForm">
+        <div class="form-group"><label class="form-label">Nombre de la marca *</label>
+          <input class="form-control" name="name" required placeholder="Ej: Honda" value="${esc(b?.name)}"></div>
+        <button type="submit" class="btn btn-primary btn-block"><i class="fas fa-floppy-disk"></i> Guardar marca</button>
+      </form>`;
+    $('brandForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const name = new FormData(e.target).get('name').trim();
+      if (!name) return;
+      const dup = G9Store.getBrands().find(x => compact(x.name) === compact(name) && x.id !== b?.id);
+      if (dup) { showToast('Esa marca ya existe', 'error'); return; }
+      G9Store.saveBrand({ id: b?.id || null, name });
+      closeModal(); renderAll(); showToast('Marca guardada.');
+    });
+    openModal();
+  }
+  function deleteBrandConfirm(id) {
+    const n = G9Store.getCategories({ brand_id: id }).length;
+    if (n) { showToast(`Esta marca tiene ${n} modelo(s). Elimina o mueve esos modelos primero.`, 'error'); return; }
+    if (!confirm(`¿Eliminar la marca "${G9Store.getBrand(id)?.name}"?`)) return;
+    G9Store.deleteBrand(id); renderAll(); showToast('Marca eliminada.');
+  }
+
+  /* ============ MODELOS (categorías) ============ */
+  function renderCategories() {
+    const cats = G9Store.getCategories();
+    const brands = G9Store.getBrands();
+    // ordenar por marca y luego por modelo
+    cats.sort((a, b) => (G9Store.getBrand(a.brand_id)?.name || '').localeCompare(G9Store.getBrand(b.brand_id)?.name || '', 'es') || a.name.localeCompare(b.name, 'es'));
+    $('tabContent').innerHTML = `
+      <div class="panel">
+        <div class="panel-head"><h2>Modelos</h2><button class="btn btn-primary btn-sm" onclick="showCategoryForm()"><i class="fas fa-plus"></i> Nuevo modelo</button></div>
+        ${!brands.length ? '<div class="empty-msg">Primero agrega una marca en la pestaña "Marcas".</div>' :
+          cats.length ? `<table><thead><tr><th>Foto</th><th>Modelo</th><th>Marca</th><th>Productos</th><th></th></tr></thead><tbody>
+          ${cats.map(c => {
+            const first = c.image || G9Store.getProducts({ category_id: c.id })[0]?.images?.[0];
+            return `<tr>
+              <td>${first ? `<img class="thumb" src="${esc(G9Store.imgSrc(first))}">` : '—'}</td>
+              <td><strong>${esc(c.name)}</strong></td>
+              <td>${esc(G9Store.getBrand(c.brand_id)?.name || '—')}</td>
+              <td>${G9Store.getProducts({ category_id: c.id }).length}</td>
+              <td><div class="row-actions">
+                <button class="edit-btn" onclick="showCategoryForm(${c.id})" title="Editar"><i class="fas fa-pen"></i></button>
+                <button class="del-btn" onclick="deleteCategoryConfirm(${c.id})" title="Eliminar"><i class="fas fa-trash"></i></button>
+              </div></td></tr>`;
+          }).join('')}</tbody></table>`
+          : '<div class="empty-msg">Aún no hay modelos. Agrega uno (CR-V, Civic, Corolla…).</div>'}
+      </div>`;
+  }
+
+  let catImage = '';
+  function showCategoryForm(id = null) {
+    const brands = G9Store.getBrands();
+    if (!brands.length) { showToast('Primero agrega una marca', 'error'); return; }
+    const c = id ? G9Store.getCategory(id) : null;
+    catImage = c?.image || '';
+    $('modalTitle').textContent = c ? 'Editar modelo' : 'Nuevo modelo';
+    $('modalBody').innerHTML = `
+      <form id="categoryForm">
+        <div class="form-row-2">
+          <div class="form-group"><label class="form-label">Marca *</label>
+            <select class="form-control" name="brand_id" required>
+              ${brands.map(b => `<option value="${b.id}" ${c?.brand_id === b.id ? 'selected' : ''}>${esc(b.name)}</option>`).join('')}
+            </select></div>
+          <div class="form-group"><label class="form-label">Modelo *</label>
+            <input class="form-control" name="name" required placeholder="Ej: CR-V" value="${esc(c?.name)}"></div>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Foto del modelo (opcional)</label>
+          <button type="button" class="btn btn-ghost btn-sm" id="catPickBtn" style="margin-bottom:.7rem;"><i class="fas fa-images"></i> Elegir foto del proyecto</button>
+          <div class="drop-zone" id="catDrop"><i class="fas fa-cloud-arrow-up"></i>Arrastra una foto o <span class="drop-zone-link">selecciona un archivo</span>
+            <input type="file" id="catFile" accept="image/*" hidden></div>
+          <div id="catImgRow"></div>
+          <div class="hint">Si no subes foto, se usa la primera foto de sus productos.</div>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block"><i class="fas fa-floppy-disk"></i> Guardar modelo</button>
+      </form>`;
+    renderCatImg();
+    $('catPickBtn').addEventListener('click', () => openPicker({ limit: 1, hideUsed: false, onDone: paths => { catImage = paths[0]; renderCatImg(); } }));
+    setupDropZone($('catDrop'), $('catFile'), files => handleFiles(files, path => { catImage = path; renderCatImg(); }, 1));
+    $('categoryForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const brand_id = parseInt(fd.get('brand_id'), 10);
+      const name = fd.get('name').trim();
+      const dup = G9Store.getCategories({ brand_id }).find(x => compact(x.name) === compact(name) && x.id !== c?.id);
+      if (dup) { showToast('Ese modelo ya existe en esa marca', 'error'); return; }
+      G9Store.saveCategory({ id: c?.id || null, name, brand_id, image: catImage });
+      closeModal(); renderAll(); showToast('Modelo guardado. Recuerda exportar el catálogo al terminar.');
+    });
+    openModal();
+  }
+  function renderCatImg() {
+    $('catImgRow').innerHTML = catImage ? `
+      <div class="img-row"><img src="${esc(G9Store.imgSrc(catImage))}"><div class="meta">${esc(catImage.split('/').pop())}</div>
+      <button type="button" class="rm" onclick="catImage='';renderCatImg()"><i class="fas fa-times"></i></button></div>` : '';
+  }
+  function deleteCategoryConfirm(id) {
+    const n = G9Store.getProducts({ category_id: id }).length;
+    if (n) { showToast(`Este modelo tiene ${n} producto(s). Elimínalos o muévelos primero.`, 'error'); return; }
+    if (!confirm(`¿Eliminar el modelo "${G9Store.getCategory(id)?.name}"?`)) return;
+    G9Store.deleteCategory(id); renderAll(); showToast('Modelo eliminado.');
+  }
+
+  /* ============ PRODUCTOS ============ */
+  function renderProducts() {
+    const brands = G9Store.getBrands();
+    let cats = G9Store.getCategories();
+    if (prodFilter.brand) cats = cats.filter(c => String(c.brand_id) === prodFilter.brand);
+    cats.sort((a, b) => (G9Store.getBrand(a.brand_id)?.name || '').localeCompare(G9Store.getBrand(b.brand_id)?.name || '', 'es') || a.name.localeCompare(b.name, 'es'));
+
+    const groups = cats.map(c => {
+      const bn = G9Store.getBrand(c.brand_id)?.name || '';
+      let items = G9Store.getProducts({ category_id: c.id });
+      if (prodFilter.q) items = items.filter(p => compact(`${bn} ${c.name} ${p.name} ${yearLabel(p)}`).includes(compact(prodFilter.q)));
+      return { c, bn, items };
+    }).filter(g => g.items.length);
+
+    $('tabContent').innerHTML = `
+      <div class="panel">
+        <div class="panel-head"><h2>Productos</h2><button class="btn btn-primary btn-sm" onclick="showProductForm()"><i class="fas fa-plus"></i> Nuevo producto</button></div>
+        <div class="toolbar">
+          <select class="form-control" id="fBrand"><option value="">Todas las marcas</option>
+            ${brands.map(b => `<option value="${b.id}" ${prodFilter.brand === String(b.id) ? 'selected' : ''}>${esc(b.name)}</option>`).join('')}</select>
+          <input class="form-control" id="fQ" placeholder="Buscar producto o modelo…" value="${esc(prodFilter.q)}">
+        </div>
+        <div id="prodGroups">${groups.length ? groups.map(g => `
+          <div class="cat-group">
+            <div class="cat-group-head" onclick="this.parentElement.classList.toggle('collapsed')">
+              <i class="fas fa-chevron-down cat-group-chevron"></i>
+              <span class="cat-group-name"><small>${esc(g.bn)}</small>${esc(g.c.name)}</span>
+              <span class="cat-group-count">${g.items.length} producto${g.items.length !== 1 ? 's' : ''}</span>
+            </div>
+            <div class="cat-group-body"><table><tbody>
+              ${g.items.map(p => `<tr>
+                <td style="width:1%"><div class="thumbs">${(p.images || []).map(im => `<img class="thumb" src="${esc(G9Store.imgSrc(im))}" loading="lazy">`).join('')}</div></td>
+                <td><strong>${esc(p.name)}</strong><br><span style="font-size:.75rem;color:var(--light)">${yearLabel(p) ? yearLabel(p) + ' · ' : ''}${(p.images || []).length} foto${(p.images || []).length !== 1 ? 's' : ''}</span></td>
+                <td><div class="row-actions">
+                  <button class="edit-btn" onclick="showProductForm(${p.id})" title="Editar"><i class="fas fa-pen"></i></button>
+                  <button class="del-btn" onclick="deleteProductConfirm(${p.id})" title="Eliminar"><i class="fas fa-trash"></i></button>
+                </div></td></tr>`).join('')}
+            </tbody></table></div>
+          </div>`).join('')
+          : `<div class="empty-msg">${G9Store.getProducts().length ? 'Ningún producto coincide con el filtro.' : 'No hay productos todavía. Dale clic a "Nuevo producto".'}</div>`}</div>
+      </div>`;
+    $('fBrand').addEventListener('change', e => { prodFilter.brand = e.target.value; renderProducts(); });
+    $('fQ').addEventListener('input', e => {
+      prodFilter.q = e.target.value;
+      const pos = e.target.selectionStart;
+      renderProducts();
+      const el = $('fQ'); el.focus(); el.setSelectionRange(pos, pos);
+    });
+  }
+
+  function deleteProductConfirm(id) {
+    const p = G9Store.getProduct(id);
+    if (!confirm(`¿Eliminar "${p?.name}"?`)) return;
+    G9Store.deleteProduct(id); renderAll(); showToast('Producto eliminado.');
+  }
+
+  let formImages = [];
+  let editingProductId = null;
+  const yearLabel = p => !p?.year_from ? '' : (p.year_to && p.year_to !== p.year_from ? `${p.year_from}–${p.year_to}` : String(p.year_from));
+
+  function showProductForm(id = null) {
+    const p = id ? G9Store.getProduct(id) : null;
+    const curCat = p ? G9Store.getCategory(p.category_id) : null;
+    const curBrand = curCat ? G9Store.getBrand(curCat.brand_id)
+                            : (prodFilter.brand ? G9Store.getBrand(parseInt(prodFilter.brand, 10)) : null);
+    formImages = p ? [...(p.images || [])] : [];
+    editingProductId = p?.id || null;
+
+    $('modalTitle').textContent = p ? 'Editar producto' : 'Nuevo producto';
+    $('modalBody').innerHTML = `
+      <form id="productForm">
+        <div class="form-group"><label class="form-label">Nombre del producto *</label>
+          <input class="form-control" name="name" required placeholder="Ej: Dashkit Negro Carbono" value="${esc(p?.name)}"></div>
+        <div class="form-row-2">
+          <div class="form-group"><label class="form-label">Marca *</label>
+            <input class="form-control" id="pBrand" list="brandList" autocomplete="off" required placeholder="Ej: Honda" value="${esc(curBrand?.name)}">
+            <datalist id="brandList"></datalist>
+            <div class="new-hint" id="bHint"></div></div>
+          <div class="form-group"><label class="form-label">Modelo *</label>
+            <input class="form-control" id="pCat" list="catList" autocomplete="off" required placeholder="Ej: Fit" value="${esc(curCat?.name)}">
+            <datalist id="catList"></datalist>
+            <div class="new-hint" id="mHint"></div></div>
+        </div>
+        <div class="hint" style="margin:-.5rem 0 1rem;">Escribe o elige de la lista. Si la marca o el modelo no existen, se crean al guardar.</div>
+        <div class="form-row-2">
+          <div class="form-group"><label class="form-label">Año desde</label>
+            <input class="form-control" name="year_from" type="number" min="1950" max="2100" placeholder="Ej: 2011" value="${p?.year_from ?? ''}"></div>
+          <div class="form-group"><label class="form-label">Año hasta</label>
+            <input class="form-control" name="year_to" type="number" min="1950" max="2100" placeholder="Ej: 2017" value="${p?.year_to ?? ''}"></div>
+        </div>
+        <div class="hint" style="margin:-.5rem 0 1rem;">Opcional. Si el cliente busca “Honda Fit 2014”, saldrá este producto porque 2014 cae dentro del rango. Si es un solo año, deja “hasta” vacío.</div>
+        <div class="form-group">
+          <label class="form-label">Fotos (2 o 3)</label>
+          <button type="button" class="btn btn-primary btn-block" id="pickBtn" style="margin-bottom:.8rem;"><i class="fas fa-images"></i> Elegir fotos del proyecto</button>
+          <div id="imgList"></div>
+          <div class="hint">Foto 1 de <b>img/productos/</b> y foto 2 de <b>img/productos-ia/</b>: al elegir la segunda, te marco la de nombre más parecido. Las fotos que ya usa otro producto no aparecen. Máximo ${MAX_PHOTOS}.</div>
+          <details style="margin-top:.8rem;">
+            <summary class="hint" style="cursor:pointer;">Otras opciones: subir desde mi computadora o pegar un link</summary>
+            <div class="drop-zone" id="dropZone" style="margin-top:.6rem;"><i class="fas fa-cloud-arrow-up"></i>Arrastra tus fotos aquí o <span class="drop-zone-link">selecciona archivos</span>
+              <input type="file" id="fileInput" accept="image/*" multiple hidden></div>
+            <button type="button" class="btn btn-ghost btn-sm" id="addUrlBtn"><i class="fas fa-link"></i> Pegar un link de imagen</button>
+          </details>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block"><i class="fas fa-floppy-disk"></i> Guardar producto</button>
+      </form>`;
+
+    const brandInput = $('pBrand'), catInput = $('pCat');
+    const findBrand = n => G9Store.getBrands().find(b => compact(b.name) === compact(n));
+    const findCat = (brand, n) => brand ? G9Store.getCategories({ brand_id: brand.id }).find(c => compact(c.name) === compact(n)) : null;
+    const refreshLists = () => {
+      const b = findBrand(brandInput.value);
+      $('brandList').innerHTML = G9Store.getBrands().map(x => `<option value="${esc(x.name)}"></option>`).join('');
+      $('catList').innerHTML = b ? G9Store.getCategories({ brand_id: b.id }).map(c => `<option value="${esc(c.name)}"></option>`).join('') : '';
+      const bn = brandInput.value.trim(), cn = catInput.value.trim();
+      $('bHint').innerHTML = bn && !b ? `<i class="fas fa-plus"></i> Se creará la marca nueva “${esc(bn)}”` : '';
+      $('mHint').innerHTML = cn && !findCat(b, cn) ? `<i class="fas fa-plus"></i> Se creará el modelo nuevo “${esc(cn)}”` : '';
+    };
+    brandInput.addEventListener('input', refreshLists);
+    catInput.addEventListener('input', refreshLists);
+    refreshLists();
+
+    renderImgList();
+    $('pickBtn').addEventListener('click', () => {
+      const slots = MAX_PHOTOS - formImages.length;
+      if (slots <= 0) { showToast(`Ya tienes ${MAX_PHOTOS} fotos. Quita una para elegir otra.`, 'error'); return; }
+      openPicker({ limit: slots, hideUsed: true, excludeProductId: editingProductId, onDone: paths => paths.forEach(addFormImage) });
+    });
+    setupDropZone($('dropZone'), $('fileInput'), files => handleFiles(files, path => addFormImage(path), MAX_PHOTOS - formImages.length));
+    $('addUrlBtn').addEventListener('click', () => {
+      if (formImages.length >= MAX_PHOTOS) { showToast(`Máximo ${MAX_PHOTOS} fotos`, 'error'); return; }
+      const url = prompt('Pega el link de la imagen (https://…)');
+      if (url && /^https?:\/\//.test(url.trim())) addFormImage(url.trim());
+      else if (url) showToast('El link debe empezar con https://', 'error');
+    });
+
+    $('productForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const fd = new FormData(e.target);
+      const bn = brandInput.value.trim(), cn = catInput.value.trim();
+      if (!bn || !cn) { showToast('Escribe la marca y el modelo', 'error'); return; }
+      if (!formImages.length) { showToast('Agrega al menos una foto', 'error'); return; }
+      const yf = parseInt(fd.get('year_from'), 10) || null;
+      const yt = parseInt(fd.get('year_to'), 10) || null;
+      if (yt && !yf) { showToast('Pon también el año inicial (“Año desde”)', 'error'); return; }
+      if (yf && yt && yt < yf) { showToast('El año final no puede ser menor que el inicial', 'error'); return; }
+
+      // Todo validado: ahora sí crea la marca y el modelo si no existen
+      const created = [];
+      let brand = findBrand(bn);
+      if (!brand) { brand = G9Store.saveBrand({ id: null, name: bn }); created.push(`marca ${bn}`); }
+      let cat = findCat(brand, cn);
+      if (!cat) { cat = G9Store.saveCategory({ id: null, name: cn, brand_id: brand.id, image: '' }); created.push(`modelo ${cn}`); }
+
+      G9Store.saveProduct({
+        id: p?.id || null, name: fd.get('name').trim(), category_id: cat.id,
+        year_from: yf, year_to: yt && yt !== yf ? yt : null,
+        images: formImages.slice(0, MAX_PHOTOS)
+      });
+      closeModal(); renderAll();
+      showToast(created.length ? `Producto guardado. Se creó: ${created.join(' y ')}.` :
+        formImages.length < 2 ? 'Guardado (tip: se recomiendan 2 o 3 fotos). Recuerda exportar.' : 'Producto guardado. Recuerda exportar el catálogo al terminar.');
+    });
+    openModal();
+  }
+
+  function addFormImage(path) {
+    if (formImages.length >= MAX_PHOTOS) return;
+    formImages.push(path); renderImgList();
+  }
+  function renderImgList() {
+    $('imgList').innerHTML = formImages.map((path, i) => `
+      <div class="img-row">
+        <img src="${esc(G9Store.imgSrc(path))}" onerror="this.style.visibility='hidden'">
+        <div class="meta"><b>${i === 0 ? 'Portada' : 'Foto ' + (i + 1)}</b>${kindOf(path) === 'ia' ? '<b style="color:#ffb020">IA</b>' : ''}${esc(path.split('/').pop())}</div>
+        ${i > 0 ? `<button type="button" onclick="moveImg(${i})" title="Hacer portada"><i class="fas fa-arrow-up"></i></button>` : ''}
+        <button type="button" class="rm" onclick="removeImg(${i})" title="Quitar"><i class="fas fa-times"></i></button>
+      </div>`).join('');
+  }
+  function moveImg(i) { const [x] = formImages.splice(i, 1); formImages.unshift(x); renderImgList(); }
+  function removeImg(i) { formImages.splice(i, 1); renderImgList(); }
+
+  /* ---------- Subida y compresión de fotos ---------- */
+  function setupDropZone(zone, input, onFiles) {
+    zone.addEventListener('click', () => input.click());
+    input.addEventListener('change', () => { onFiles(input.files); input.value = ''; });
+    ['dragenter', 'dragover'].forEach(ev => zone.addEventListener(ev, e => { e.preventDefault(); zone.classList.add('dragover'); }));
+    ['dragleave', 'drop'].forEach(ev => zone.addEventListener(ev, e => { e.preventDefault(); zone.classList.remove('dragover'); }));
+    zone.addEventListener('drop', e => onFiles(e.dataTransfer.files));
+  }
+  function makeFileName(original) {
+    const base = (original || 'foto').replace(/\.[^.]+$/, '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40) || 'foto';
+    return `${base}-${Date.now().toString(36)}${Math.random().toString(36).slice(2, 5)}.jpg`;
+  }
+  async function handleFiles(fileList, onDone, limit) {
+    let files = [...fileList].filter(f => f.type.startsWith('image/'));
+    if (!files.length) { showToast('Selecciona un archivo de imagen válido', 'error'); return; }
+    if (limit <= 0) { showToast(`Máximo ${MAX_PHOTOS} fotos`, 'error'); return; }
+    if (files.length > limit) { showToast(`Solo caben ${limit} foto(s) más; se tomaron las primeras.`, 'error'); files = files.slice(0, limit); }
+    for (const file of files) {
+      try {
+        const blob = await compressImage(file);
+        const name = makeFileName(file.name);
+        await G9Store.images.put(name, blob);
+        onDone(IMG_FOLDER + name);
+      } catch (e) { console.error(e); showToast(`No se pudo procesar ${file.name}`, 'error'); }
+    }
+    renderSyncBar();
+  }
+  // 1000px / calidad 0.72: se ven nítidas en pantalla y pesan ~80-150 KB
+  function compressImage(file, maxDim = 1000, quality = 0.72) {
+    return new Promise((resolve, reject) => {
+      const url = URL.createObjectURL(file);
+      const img = new Image();
+      img.onload = () => {
+        let { width, height } = img;
+        if (width > maxDim || height > maxDim) {
+          if (width > height) { height = Math.round(height * maxDim / width); width = maxDim; }
+          else { width = Math.round(width * maxDim / height); height = maxDim; }
+        }
+        const canvas = document.createElement('canvas');
+        canvas.width = width; canvas.height = height;
+        const ctx = canvas.getContext('2d');
+        ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, width, height);
+        ctx.drawImage(img, 0, 0, width, height);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(b => b ? resolve(b) : reject(new Error('No se pudo comprimir')), 'image/jpeg', quality);
+      };
+      img.onerror = () => { URL.revokeObjectURL(url); reject(new Error('No se pudo leer la imagen')); };
+      img.src = url;
+    });
+  }
+
+  /* ============ SELECTOR DE FOTOS DEL PROYECTO ============
+     Lee dos carpetas del proyecto:
+       img/productos/      -> fotos normales
+       img/productos-ia/   -> fotos en formato IA (mismo nombre, con un "+" al inicio)
+     Fuentes (se prueban todas):
+       1) Carpeta conectada (Chrome/Edge): lee las carpetas reales, siempre al día.
+       2) data/images.json (lo genera actualizar-fotos.py).
+       3) Listado del servidor local (python -m http.server, Live Server).  */
+  const IMG_EXT = /\.(jpe?g|png|webp|gif|avif|svg)$/i;
+  const FS_OK = typeof window.showDirectoryPicker === 'function';
+  const DIRS = { normal: IMG_FOLDER, ia: IMG_FOLDER_IA };
+  const kindOf = path => String(path || '').includes('/productos-ia/') ? 'ia' : 'normal';
+  const isLocalPath = p => p && !/^(https?:|data:|blob:)/.test(p);
+  let rootHandle = null;
+  const folderPreview = {};   // ruta -> { key, url }
+  let picker = null;
+
+  function hdb() {
+    return new Promise((res, rej) => {
+      const r = indexedDB.open('tecnoauto_handles', 1);
+      r.onupgradeneeded = () => r.result.createObjectStore('h');
+      r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+    });
+  }
+  async function hPut(k, v) {
+    const db = await hdb();
+    return new Promise((res, rej) => { const t = db.transaction('h', 'readwrite'); t.objectStore('h').put(v, k); t.oncomplete = res; t.onerror = () => rej(t.error); });
+  }
+  async function hGet(k) {
+    const db = await hdb();
+    return new Promise((res, rej) => { const t = db.transaction('h', 'readonly'); const rq = t.objectStore('h').get(k); t.oncomplete = () => res(rq.result); t.onerror = () => rej(t.error); });
+  }
+  async function loadFolderHandle() {
+    if (!FS_OK) return;
+    try { rootHandle = (await hGet('root')) || null; } catch (e) { rootHandle = null; }
+  }
+
+  async function dirHandle(kind) {
+    if (!rootHandle) return null;
+    const name = kind === 'ia' ? 'productos-ia' : 'productos';
+    try {
+      const img = rootHandle.name === 'img' ? rootHandle : await rootHandle.getDirectoryHandle('img');
+      return await img.getDirectoryHandle(name);
+    } catch (e) { return null; }
+  }
+  async function connectFolder() {
+    try {
+      const picked = await window.showDirectoryPicker({ id: 'tecnoauto-proyecto', mode: 'read' });
+      const prev = rootHandle;
+      rootHandle = picked;
+      if (!(await dirHandle('normal')) && !(await dirHandle('ia'))) {
+        rootHandle = prev;
+        showToast('No encontré img/productos ni img/productos-ia ahí. Elige la carpeta principal del proyecto.', 'error');
+        return false;
+      }
+      await hPut('root', picked);
+      return true;
+    } catch (e) { return false; } // canceló
+  }
+  async function folderGranted(ask) {
+    if (!rootHandle) return false;
+    try {
+      let p = await rootHandle.queryPermission({ mode: 'read' });
+      if (p !== 'granted' && ask) p = await rootHandle.requestPermission({ mode: 'read' });
+      return p === 'granted';
+    } catch (e) { return false; }
+  }
+  async function readFolder(kind) {
+    const dir = await dirHandle(kind);
+    if (!dir) return [];
+    const out = [];
+    for await (const [name, h] of dir.entries()) {
+      if (h.kind !== 'file' || name.startsWith('.') || !IMG_EXT.test(name)) continue;
+      const f = await h.getFile();
+      const path = DIRS[kind] + name;
+      const key = f.size + '-' + f.lastModified;
+      let c = folderPreview[path];
+      if (!c || c.key !== key) { c = { key, url: URL.createObjectURL(f) }; folderPreview[path] = c; }
+      out.push({ name, path, kind, size: f.size, url: c.url });
+    }
+    return out;
+  }
+  async function listManifest() {
+    try {
+      const r = await fetch('../data/images.json?v=' + Date.now(), { cache: 'no-store' });
+      if (!r.ok) return { normal: [], ia: [] };
+      const a = await r.json();
+      if (Array.isArray(a)) return { normal: a, ia: [] };
+      return { normal: a.normal || [], ia: a.ia || [] };
+    } catch (e) { return { normal: [], ia: [] }; }
+  }
+  async function listServerIndex(kind) {
+    try {
+      const r = await fetch('../' + DIRS[kind], { cache: 'no-store' });
+      if (!r.ok) return [];
+      const t = await r.text();
+      return [...t.matchAll(/href="([^"?#]+)"/gi)].map(m => { try { return decodeURIComponent(m[1].split('/').pop()); } catch (e) { return ''; } }).filter(n => IMG_EXT.test(n));
+    } catch (e) { return []; }
+  }
+  async function getProjectImages(ask) {
+    const lists = { normal: [], ia: [] };
+    let fromFolder = false;
+    if (await folderGranted(ask)) {
+      try { lists.normal = await readFolder('normal'); lists.ia = await readFolder('ia'); fromFolder = true; } catch (e) { console.warn(e); }
+    }
+    if (!fromFolder) {
+      const m = await listManifest();
+      for (const k of ['normal', 'ia']) {
+        const names = new Set([...m[k], ...(await listServerIndex(k))].filter(n => IMG_EXT.test(n)));
+        lists[k] = [...names].map(n => ({ name: n, path: DIRS[k] + n, kind: k }));
+      }
+    }
+    const by = (a, b) => a.name.localeCompare(b.name, 'es', { numeric: true });
+    lists.normal.sort(by); lists.ia.sort(by);
+    return { lists, fromFolder };
+  }
+
+  /* ---------- Parecido entre nombres ---------- */
+  // Quita extensión, "+" y símbolos; "+Honda Fit 2011.jpg" y "Honda Fit 2011.jpg" quedan iguales.
+  const stem = n => compact(String(n).replace(/\.[^.]+$/, ''));
+  function lev(a, b) {
+    const m = a.length, n = b.length;
+    let prev = Array.from({ length: n + 1 }, (_, j) => j);
+    for (let i = 1; i <= m; i++) {
+      const cur = [i];
+      for (let j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      prev = cur;
+    }
+    return prev[n];
+  }
+  function similarity(a, b) {
+    const x = stem(a), y = stem(b);
+    if (!x || !y) return 0;
+    if (x === y) return 1;
+    const len = Math.max(x.length, y.length);
+    let s = 1 - lev(x, y) / len;
+    if (x.includes(y) || y.includes(x)) s = Math.max(s, 0.9 * Math.min(x.length, y.length) / len + 0.1);
+    return s;
+  }
+  const BEST_MIN = 0.6;
+
+  // Fotos que ya usa otro producto (o que ya elegiste en este formulario)
+  function usedImagePaths(excludeProductId) {
+    const s = new Set();
+    G9Store.getProducts().forEach(p => { if (p.id !== excludeProductId) (p.images || []).forEach(i => { if (isLocalPath(i)) s.add(i); }); });
+    formImages.forEach(i => { if (isLocalPath(i)) s.add(i); });
+    return s;
+  }
+  // Foto de referencia: la primera que ya tiene el producto; si no, la primera que elijas aquí
+  function pickerReference() {
+    return formImages.find(isLocalPath) || [...picker.selected][0] || null;
+  }
+  // Fotos visibles de una pestaña, con la más parecida a la referencia primero
+  function pickerRows(kind) {
+    const P = picker;
+    const used = P.hideUsed ? usedImagePaths(P.excludeProductId) : new Set();
+    const ref = pickerReference();
+    const cross = !!ref && kindOf(ref) !== kind;
+    let rows = (P.lists[kind] || []).map(i => ({ ...i, used: used.has(i.path), score: cross ? similarity(i.name, ref.split('/').pop()) : 0 }));
+    const hidden = (P.hideUsed && !P.showUsed) ? rows.filter(r => r.used).length : 0;
+    if (P.hideUsed && !P.showUsed) rows = rows.filter(r => !r.used);
+    const q = compact(P.q);
+    if (q) rows = rows.filter(r => compact(r.name).includes(q));
+    if (cross) rows.sort((a, b) => b.score - a.score || a.name.localeCompare(b.name, 'es', { numeric: true }));
+    const best = cross && rows.length && rows[0].score >= BEST_MIN && !rows[0].used ? rows[0] : null;
+    return { rows, hidden, best, cross };
+  }
+  // Marca sola la mejor coincidencia (una vez por pestaña y referencia)
+  function autoSelectBest() {
+    const P = picker; if (!P) return;
+    const ref = pickerReference();
+    if (!ref) return;
+    const key = P.tab + '|' + ref;
+    if (P.autoDone.has(key)) return;
+    P.autoDone.add(key);
+    const { best } = pickerRows(P.tab);
+    if (best && P.selected.size < P.limit && !P.selected.has(best.path)) P.selected.add(best.path);
+  }
+
+  async function openPicker(opts) {
+    const ref = formImages.find(isLocalPath);
+    // si ya hay una foto de un formato, abre directo la otra carpeta
+    picker = { ...opts, selected: new Set(), showUsed: false, q: '', lists: { normal: [], ia: [] }, fromFolder: false,
+               tab: ref && kindOf(ref) === 'normal' ? 'ia' : 'normal', autoDone: new Set() };
+    $('pickerTitle').textContent = opts.limit === 1 ? 'Elegir foto' : 'Elegir fotos';
+    $('pickerBody').innerHTML = '<div class="empty-msg"><i class="fas fa-circle-notch fa-spin"></i> Leyendo las fotos del proyecto…</div>';
+    $('pickerOverlay').classList.add('show');
+    await refreshPicker(true);
+  }
+  async function refreshPicker(ask) {
+    if (!picker) return;
+    const r = await getProjectImages(ask);
+    if (!picker) return;
+    picker.lists = r.lists; picker.fromFolder = r.fromFolder;
+    autoSelectBest();
+    renderPicker();
+  }
+  function closePicker() { $('pickerOverlay').classList.remove('show'); picker = null; }
+  $('pickerOverlay').addEventListener('click', e => { if (e.target === $('pickerOverlay')) closePicker(); });
+
+  async function pickerConnect() { if (await connectFolder()) await refreshPicker(true); }
+  async function pickerRefresh() { await refreshPicker(true); showToast('Lista de fotos actualizada'); }
+  function pickerTab(kind) { picker.tab = kind; autoSelectBest(); renderPicker(); }
+
+  function renderPicker() {
+    const P = picker;
+    const nN = P.lists.normal.length, nI = P.lists.ia.length, total = nN + nI;
+    let status;
+    if (P.fromFolder) {
+      status = `<i class="fas fa-circle-check" style="color:#34c759"></i><div class="grow">Carpeta conectada · <b>${nN}</b> normales y <b>${nI}</b> IA</div>`;
+    } else if (total) {
+      status = `<i class="fas fa-circle-info" style="color:var(--red-2)"></i><div class="grow"><b>${nN}</b> normales y <b>${nI}</b> IA detectadas.${rootHandle ? ' Falta dar permiso a la carpeta para ver fotos nuevas.' : ''}</div>`;
+    } else {
+      status = `<i class="fas fa-triangle-exclamation" style="color:#ffb020"></i><div class="grow">No se encontraron fotos. Copia las normales a <b>img/productos/</b> y las IA a <b>img/productos-ia/</b>${FS_OK ? ' y conecta la carpeta del proyecto aquí' : ''}.${FS_OK ? '' : ' Tu navegador no puede leer carpetas: usa Chrome o Edge, o corre <b>actualizar-fotos.py</b>.'}</div>`;
+    }
+    const connectLabel = !rootHandle ? 'Conectar carpeta del proyecto' : P.fromFolder ? 'Cambiar carpeta' : 'Dar permiso a la carpeta';
+    const tabBtn = (k, label, icon, n) => `<button type="button" class="pick-tab ${P.tab === k ? 'active' : ''}" onclick="pickerTab('${k}')"><i class="fas ${icon}"></i> ${label}<span class="n">${n}</span></button>`;
+    $('pickerBody').innerHTML = `
+      <div class="pick-status">${status}
+        ${FS_OK ? `<button type="button" class="btn ${P.fromFolder ? 'btn-ghost' : 'btn-primary'} btn-sm" onclick="pickerConnect()"><i class="fas fa-folder-open"></i> ${connectLabel}</button>` : ''}
+        <button type="button" class="btn btn-ghost btn-sm" onclick="pickerRefresh()"><i class="fas fa-rotate"></i> Actualizar</button>
+      </div>
+      <div class="pick-tabs">${tabBtn('normal', 'Normales', 'fa-camera', nN)}${tabBtn('ia', 'IA (+)', 'fa-wand-magic-sparkles', nI)}</div>
+      <div class="pick-controls">
+        <input class="form-control" id="pickQ" placeholder="Buscar por nombre de archivo…" value="${esc(P.q)}">
+        ${P.hideUsed ? `<label><input type="checkbox" id="pickShowUsed" ${P.showUsed ? 'checked' : ''}> Mostrar también las ya usadas</label>` : ''}
+      </div>
+      <div id="pickGrid"></div>
+      <div class="pick-foot" id="pickFoot"></div>`;
+    $('pickQ').addEventListener('input', e => { picker.q = e.target.value; renderPickGrid(); });
+    const su = $('pickShowUsed');
+    if (su) su.addEventListener('change', e => { picker.showUsed = e.target.checked; renderPickGrid(); });
+    $('pickGrid').addEventListener('click', e => {
+      const it = e.target.closest('.pick-item'); if (!it) return;
+      const path = it.dataset.path;
+      if (P.selected.has(path)) P.selected.delete(path);
+      else {
+        if (P.limit === 1) P.selected.clear();
+        else if (P.selected.size >= P.limit) { showToast(`Solo puedes elegir ${P.limit} foto${P.limit !== 1 ? 's' : ''} más.`, 'error'); return; }
+        P.selected.add(path);
+      }
+      renderPickGrid();
+    });
+    renderPickGrid();
+  }
+
+  function renderPickGrid() {
+    const P = picker; if (!P) return;
+    const { rows, hidden, best, cross } = pickerRows(P.tab);
+    const total = (P.lists[P.tab] || []).length;
+    let html = '';
+    if (cross && best) {
+      html += `<div class="pick-tip"><i class="fas fa-wand-magic-sparkles"></i> La más parecida a <b>${esc(pickerReference().split('/').pop())}</b> va primero y ya viene marcada.</div>`;
+    }
+    if (rows.length) {
+      html += `<div class="pick-grid">${rows.map(r => {
+        const sel = P.selected.has(r.path);
+        return `<div class="pick-item ${sel ? 'sel' : ''} ${r.used ? 'used' : ''} ${best && r.path === best.path ? 'best' : ''}" data-path="${esc(r.path)}" title="${esc(r.name)}">
+          <img src="${esc(r.url || G9Store.imgSrc(r.path))}" loading="lazy" alt="" onerror="this.style.visibility='hidden'">
+          <div class="pick-name">${esc(r.name)}</div>
+          ${best && r.path === best.path ? '<span class="pick-badge best-b"><i class="fas fa-star"></i> Mejor coincidencia</span>' : (r.used ? '<span class="pick-badge">En uso</span>' : '')}
+          ${r.size > 600 * 1024 ? `<span class="pick-badge big" title="Foto pesada: tarda en cargar en el sitio">${formatBytes(r.size)}</span>` : ''}
+          <i class="fas fa-circle-check pick-check"></i></div>`;
+      }).join('')}</div>`;
+    } else if (!total) {
+      html += `<div class="empty-msg">No hay fotos en <b>${DIRS[P.tab]}</b>.<br>Copia ahí tus fotos${P.tab === 'ia' ? ' en formato IA' : ''} y toca “Actualizar”.</div>`;
+    } else if (compact(P.q)) {
+      html += '<div class="empty-msg">Ninguna foto coincide con la búsqueda.</div>';
+    } else {
+      html += `<div class="empty-msg">Todas las fotos de esta carpeta ya están en uso.<br>Copia fotos nuevas a <b>${DIRS[P.tab]}</b> y toca “Actualizar”.</div>`;
+    }
+    $('pickGrid').innerHTML = html;
+    const n = P.selected.size;
+    $('pickFoot').innerHTML = `<span>${hidden ? `${hidden} ya usada${hidden !== 1 ? 's' : ''} oculta${hidden !== 1 ? 's' : ''} · ` : ''}${P.limit === 1 ? 'Elige 1 foto' : `Elegidas ${n} de ${P.limit}`}</span>
+      <button type="button" class="btn btn-primary btn-sm" ${n ? '' : 'disabled'} onclick="confirmPicker()"><i class="fas fa-check"></i> Agregar${n ? ` ${n} foto${n !== 1 ? 's' : ''}` : ''}</button>`;
+  }
+
+  function confirmPicker() {
+    const P = picker; if (!P || !P.selected.size) return;
+    const paths = [...P.selected];
+    const all = [...P.lists.normal, ...P.lists.ia];
+    paths.forEach(p => { const it = all.find(i => i.path === p); if (it?.url) G9Store.setPreview(p, it.url); });
+    const cb = P.onDone;
+    closePicker();
+    cb(paths);
+  }
+
+  /* ---------- Modal ---------- */
+  function openModal() { $('modalOverlay').classList.add('show'); }
+  function closeModal() { $('modalOverlay').classList.remove('show'); }
+  $('modalOverlay').addEventListener('click', e => { if (e.target === $('modalOverlay')) closeModal(); });
+
+  /* ============ EXPORTAR / IMPORTAR ============ */
+  function renderSyncBar() {
+    G9Store.images.count().then(pending => {
+      $('syncBar').innerHTML = `
+        <div class="sync-bar ${pending ? 'pending' : ''}">
+          <div class="sync-info"><span class="sync-dot"></span>
+            ${pending ? `<strong>${pending} foto${pending !== 1 ? 's' : ''} sin publicar.</strong> Exporta el catálogo y sube el contenido al repositorio para que tus clientes lo vean.`
+                      : 'Los cambios que hagas aquí solo se publican cuando exportas el catálogo y lo subes al repositorio.'}
+          </div>
+          <div class="sync-actions">
+            <button class="btn btn-primary btn-sm" id="exportBtn" onclick="exportCatalog()"><i class="fas fa-file-zipper"></i> Exportar catálogo</button>
+            <button class="btn btn-ghost btn-sm" onclick="$('importZipInput').click()"><i class="fas fa-upload"></i> Importar</button>
+            <button class="btn btn-ghost btn-sm" onclick="discardLocalChanges()" title="Descarta los cambios de este navegador y vuelve a lo publicado"><i class="fas fa-rotate-left"></i></button>
+          </div>
+        </div>`;
+    }).catch(() => {});
+  }
+
+  async function exportCatalog() {
+    if (typeof JSZip === 'undefined') { showToast('No se pudo cargar el compresor. Revisa tu conexión a internet.', 'error'); return; }
+    showToast('Preparando el catálogo…');
+    try {
+      const zip = new JSZip();
+      const products = JSON.parse(JSON.stringify(G9Store.getProducts()));
+      const categories = JSON.parse(JSON.stringify(G9Store.getCategories()));
+      const brands = JSON.parse(JSON.stringify(G9Store.getBrands()));
+      const imgFolder = zip.folder('img').folder('productos');
+
+      // Solo las fotos locales que realmente usa algún producto o modelo
+      const used = new Set();
+      products.forEach(p => (p.images || []).forEach(s => used.add(s.split('/').pop())));
+      categories.forEach(c => { if (c.image) used.add(c.image.split('/').pop()); });
+      const pending = (await G9Store.images.all()).filter(x => used.has(x.name));
+      pending.forEach(({ name, blob }) => imgFolder.file(name, blob));
+
+      const dataFolder = zip.folder('data');
+      dataFolder.file('products.json', JSON.stringify(products, null, 2));
+      dataFolder.file('categories.json', JSON.stringify(categories, null, 2));
+      dataFolder.file('brands.json', JSON.stringify(brands, null, 2));
+
+      zip.file('LEEME.txt',
+        'CATALOGO TECNO ORIENTAL (AUTOS)\n===============================\n\n' +
+        'Exportado: ' + new Date().toLocaleString('es-HN') + '\n' +
+        'Marcas: ' + brands.length + '\nModelos: ' + categories.length + '\nProductos: ' + products.length + '\n' +
+        'Fotos nuevas incluidas: ' + pending.length + '\n\n' +
+        'COMO PUBLICARLO:\n' +
+        '1. Descomprime este ZIP.\n' +
+        '2. Copia las carpetas "data" e "img" dentro del proyecto, reemplazando lo que ya esta.\n' +
+        '3. Sube los cambios a GitHub (git add . / git commit / git push).\n' +
+        '4. Espera 1-2 minutos y revisa el sitio publicado.\n\n' +
+        'IMPORTANTE: guarda este ZIP. Para seguir editando en otra computadora,\n' +
+        'abre el admin ahi y usa el boton "Importar" con este mismo archivo.\n');
+
+      const blob = await zip.generateAsync({ type: 'blob', compression: 'DEFLATE', compressionOptions: { level: 6 } }, meta => {
+        const btn = $('exportBtn'); if (btn) btn.innerHTML = `<i class="fas fa-spinner fa-spin"></i> ${Math.round(meta.percent)}%`;
+      });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = `catalogo-autos-${new Date().toISOString().slice(0, 10)}.zip`;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+      showToast(`Catálogo exportado (${formatBytes(blob.size)}). Descomprímelo sobre tu proyecto y súbelo a GitHub.`);
+      renderSyncBar();
+    } catch (err) {
+      console.error(err); showToast('No se pudo exportar el catálogo', 'error'); renderSyncBar();
+    }
+  }
+
+  $('importZipInput').addEventListener('change', e => { if (e.target.files[0]) { importCatalog(e.target.files[0]); e.target.value = ''; } });
+  async function importCatalog(file) {
+    if (typeof JSZip === 'undefined') { showToast('No se pudo cargar el compresor. Revisa tu conexión.', 'error'); return; }
+    if (!confirm('Esto reemplaza el catálogo de ESTE navegador con el del archivo. ¿Continuar?')) return;
+    showToast('Leyendo el archivo…');
+    try {
+      const zip = await JSZip.loadAsync(file);
+      const read = async name => { const f = zip.file('data/' + name + '.json') || zip.file(name + '.json'); return f ? JSON.parse(await f.async('string')) : null; };
+      const products = await read('products');
+      if (!products) { showToast('El ZIP no contiene products.json', 'error'); return; }
+      const categories = await read('categories');
+      const brands = await read('brands');
+      let loaded = 0;
+      for (const f of zip.file(/^img\/productos\/.+/)) {
+        await G9Store.images.put(f.name.split('/').pop(), await f.async('blob')); loaded++;
+      }
+      G9Store.replaceAll(products, categories, brands);
+      showToast(`Catálogo importado: ${products.length} productos y ${loaded} fotos.`);
+      setTimeout(() => location.reload(), 1200);
+    } catch (err) {
+      console.error(err); showToast('No se pudo leer el archivo. ¿Es un ZIP exportado desde aquí?', 'error');
+    }
+  }
+
+  async function discardLocalChanges() {
+    if (!confirm('Esto borra los cambios y fotos guardados en ESTE navegador y vuelve a lo que está publicado. ¿Continuar?')) return;
+    await G9Store.resetLocal();
+    location.reload();
+  }
+
+  /* ---------- Inicio ---------- */
+  (async function boot() {
+    await G9Store.init({ base: '../', admin: true });
+    await loadFolderHandle();
+    if (sessionStorage.getItem('tecnoauto_admin') === '1') enterAdmin();
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Chevrolet"
+  },
+  {
+    "id": 2,
+    "name": "Chrysler"
+  },
+  {
+    "id": 4,
+    "name": "Dodge"
+  },
+  {
+    "id": 5,
+    "name": "Ford"
+  },
+  {
+    "id": 6,
+    "name": "Hilux"
+  },
+  {
+    "id": 7,
+    "name": "Honda"
+  },
+  {
+    "id": 8,
+    "name": "Hyundai"
+  },
+  {
+    "id": 9,
+    "name": "Isuzu"
+  },
+  {
+    "id": 19,
+    "name": "Jac"
+  },
+  {
+    "id": 10,
+    "name": "Jeep"
+  },
+  {
+    "id": 11,
+    "name": "Kia"
+  },
+  {
+    "id": 12,
+    "name": "Lexus"
+  },
+  {
+    "id": 13,
+    "name": "Mazda"
+  },
+  {
+    "id": 17,
+    "name": "Mitsubishi"
+  },
+  {
+    "id": 14,
+    "name": "Nissan"
+  },
+  {
+    "id": 18,
+    "name": "Subaru"
+  },
+  {
+    "id": 16,
+    "name": "Suzuki"
+  },
+  {
+    "id": 15,
+    "name": "Toyota"
+  },
+  {
+    "id": 3,
+    "name": "Universal"
+  },
+  {
+    "id": 20,
+    "name": "Volskswagen"
+  }
+]
